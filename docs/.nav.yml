@@ -1,0 +1,14 @@
+# Ordre du menu latéral (plugin awesome-nav). Les recettes de chaque dossier
+# sont ajoutées automatiquement, en ordre alphabétique.
+nav:
+  - Accueil: index.md
+  - Déjeuner: recettes/dejeuner
+  - Entrées: recettes/entrees
+  - Soupes: recettes/soupes
+  - Pains: recettes/pains
+  - Accompagnements: recettes/accompagnements
+  - Plats principaux: recettes/plats
+  - Desserts: recettes/desserts
+  - Boissons: recettes/boissons
+  - Thermomix: thermomix.md
+  - Étiquettes: etiquettes.md

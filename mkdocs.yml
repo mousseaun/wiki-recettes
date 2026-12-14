@@ -1,0 +1,61 @@
+site_name: Mes meilleures recettes
+site_description: Wiki personnel de recettes culinaires
+# site_url: https://mousseaun.github.io/wiki-recettes/   # à activer une fois GitHub Pages en place
+repo_url: https://github.com/mousseaun/wiki-recettes
+repo_name: wiki-recettes
+edit_uri: edit/main/docs/
+
+theme:
+  name: material
+  language: fr
+  font: false            # Verdana, comme le wiki d'origine (voir recettes.css)
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: custom      # couleurs reprises du thème « abitmodern » (recettes.css)
+      accent: custom
+      toggle:
+        icon: material/weather-night
+        name: Mode sombre
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/weather-sunny
+        name: Mode clair
+  icon:
+    logo: material/chef-hat
+  features:
+    - navigation.indexes
+    - navigation.top
+    - navigation.instant
+    - search.suggest
+    - search.highlight
+    - content.action.edit
+
+plugins:
+  - search:
+      lang: fr
+  - tags
+  - awesome-nav
+
+extra_css:
+  - stylesheets/recettes.css
+
+markdown_extensions:
+  - attr_list
+  - md_in_html
+  - admonition
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.tasklist:
+      custom_checkbox: true
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+
+# L'ordre du menu est défini dans docs/.nav.yml ; une nouvelle recette
+# apparaît automatiquement dans sa catégorie.

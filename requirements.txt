@@ -1,0 +1,4 @@
+mkdocs-material>=9.6
+requests>=2.31
+beautifulsoup4>=4.12
+mkdocs-awesome-nav>=3
