@@ -1,6 +1,6 @@
 site_name: Mes meilleures recettes
 site_description: Wiki personnel de recettes culinaires
-# site_url: https://mousseaun.github.io/wiki-recettes/   # à activer une fois GitHub Pages en place
+site_url: https://mousseaun.github.io/wiki-recettes/
 repo_url: https://github.com/mousseaun/wiki-recettes
 repo_name: wiki-recettes
 edit_uri: edit/main/docs/
