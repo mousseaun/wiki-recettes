@@ -1,0 +1,190 @@
+# Rapport de migration du PmWiki (2026-12-15)
+
+- Recettes migrées : 175
+- Pages absentes ou vides : 0
+- Erreurs : 0
+- Images non récupérées : 0
+
+## Titres en double (renommés)
+
+- Pain au levain (Pains) (`Pains.PainAuLevainOptimisé`)
+- Crème glacée (Thermomix) (`Thermomix.CrèmeGlacée`)
+- Mousse aux fraises (Thermomix) (`Thermomix.MousseAuxFraises`)
+
+## Recettes migrées
+
+- [Gratin de courgettes](docs/recettes/accompagnements/gratin-de-courgettes.md) ← `Accompagnements.GratinDeCourgettes`
+- [Oignons marinés](docs/recettes/accompagnements/oignons-marines.md) ← `Accompagnements.OignonsMarinés`
+- [Pesto](docs/recettes/accompagnements/pesto.md) ← `Accompagnements.Pesto`
+- [Pouding au maïs frais](docs/recettes/accompagnements/pouding-au-mais-frais.md) ← `Accompagnements.PoudingAuMaïsFrais`
+- [Salade de choux crémeuse](docs/recettes/accompagnements/salade-de-choux-cremeuse.md) ← `Accompagnements.SaladeDeChouxCrémeuse`
+- [Salsa verde](docs/recettes/accompagnements/salsa-verde.md) ← `Accompagnements.SalsaVerde`
+- [Sauce aux atocas](docs/recettes/accompagnements/sauce-aux-atocas.md) ← `Accompagnements.SauceAuxAtocas`
+- [Sauce satay](docs/recettes/accompagnements/sauce-satay.md) ← `Accompagnements.SauceSatay`
+- [Limonade à l'érable](docs/recettes/boissons/limonade-a-l-erable.md) ← `Boissons.LimonadeÀLérable`
+- [Punch chaud de Noël](docs/recettes/boissons/punch-chaud-de-noel.md) ← `Boissons.PunchChaudDeNoël`
+- [Punch de Noël](docs/recettes/boissons/punch-de-noel.md) ← `Boissons.PunchDeNoël`
+- [Punch instantané](docs/recettes/boissons/punch-instantane.md) ← `Boissons.PunchInstantané`
+- [Rhum Punch](docs/recettes/boissons/rhum-punch.md) ← `Boissons.RhumPunch`
+- [Sangria](docs/recettes/boissons/sangria.md) ← `Boissons.Sangria`
+- [Spritz à la clémentine](docs/recettes/boissons/spritz-a-la-clementine.md) ← `Boissons.SpritzÀLaClémentine`
+- [Craquelins à l'épeautre](docs/recettes/entrees/craquelins-a-l-epeautre.md) ← `CraquelinesÉpeautre.CraquelinsÀLépeautre`
+- [Crêpes](docs/recettes/dejeuner/crepes.md) ← `Déjeuner.Crêpes`
+- [Crêpes farcies au beurre de pinottes et à la confiture](docs/recettes/dejeuner/crepes-farcies-au-beurre-de-pinottes-et-a-la-confiture.md) ← `Déjeuner.CrêpesFarciesAuBeurreDePinottesEtÀLaConfiture`
+- [Gaufres liégeoises](docs/recettes/dejeuner/gaufres-liegeoises.md) ← `Déjeuner.GaufresLiégeoises`
+- [Granola de Bruce](docs/recettes/dejeuner/granola-de-bruce.md) ← `Déjeuner.GranolaDeBruce`
+- [Scones](docs/recettes/dejeuner/scones.md) ← `Déjeuner.Scones`
+- [Aspic aux crevettes](docs/recettes/entrees/aspic-aux-crevettes.md) ← `Entrées.AspicAuxCrevettes`
+- [Boulettes aigres-douces au veau](docs/recettes/entrees/boulettes-aigres-douces-au-veau.md) ← `Entrées.BoulettesAigres-doucesAuVeau`
+- [Boulettes aux épinards](docs/recettes/entrees/boulettes-aux-epinards.md) ← `Entrées.BoulettesAuxÉpinards`
+- [Bûche aux deux saumons](docs/recettes/entrees/buche-aux-deux-saumons.md) ← `Entrées.BûcheAuxDeuxSaumons`
+- [Cake au jambon et olives](docs/recettes/entrees/cake-au-jambon-et-olives.md) ← `Entrées.CakeAuJambonEtOlives`
+- [Cocktail de crevettes rôties avec sauce au raifort](docs/recettes/entrees/cocktail-de-crevettes-roties-avec-sauce-au-raifort.md) ← `Entrées.CocktailDeCrevettesRôtiesAvecSauceAuRaifort`
+- [Confit d’oignon](docs/recettes/entrees/confit-doignon.md) ← `Entrées.ConfitD’oignon`
+- [Confiture de poivrons rouges](docs/recettes/entrees/confiture-de-poivrons-rouges.md) ← `Entrées.ConfitureDePoivronsRouges`
+- [Craquelins au parmesan](docs/recettes/entrees/craquelins-au-parmesan.md) ← `Entrées.CraquelinsAuParmesan`
+- [Croquettes de courgettes](docs/recettes/entrees/croquettes-de-courgettes.md) ← `Entrées.CroquettesDeCourgettes`
+- [Crème piima](docs/recettes/entrees/creme-piima.md) ← `Entrées.CrèmePiima`
+- [Hummus de courge musquée au sirop d'érable](docs/recettes/entrees/hummus-de-courge-musquee-au-sirop-d-erable.md) ← `Entrées.HummusDeCourgeMusquéeAuSiropDérable`
+- [Mousse de foie de volaille à basse température](docs/recettes/entrees/mousse-de-foie-de-volaille-a-basse-temperature.md) ← `Entrées.MousseDeFoieDeVolailleÀBasseTempérature`
+- [Muhammara](docs/recettes/entrees/muhammara.md) ← `Entrées.Muhammara`
+- [Pain finlandais](docs/recettes/entrees/pain-finlandais.md) ← `Entrées.PainFinlandais`
+- [Petits pains à la vapeur au porc barbecue chinois](docs/recettes/entrees/petits-pains-a-la-vapeur-au-porc-barbecue-chinois.md) ← `Entrées.PetitsPainsÀLaVapeurAuPorcBarbecueChinois`
+- [Rouleaux de pizza](docs/recettes/entrees/rouleaux-de-pizza.md) ← `Entrées.RouleauxDePizza`
+- [Salade de crevettes et avocat](docs/recettes/entrees/salade-de-crevettes-et-avocat.md) ← `Entrées.SaladeDeCrevettesEtAvocat`
+- [Taramasalata](docs/recettes/entrees/taramasalata.md) ← `Entrées.Taramasalata`
+- [Tarte Romanoff au caviar](docs/recettes/entrees/tarte-romanoff-au-caviar.md) ← `Entrées.TarteRomanoffAuCaviar`
+- [Tarte soleil à la courge et au fromage de chèvre](docs/recettes/entrees/tarte-soleil-a-la-courge-et-au-fromage-de-chevre.md) ← `Entrées.TarteSoleilÀLaCourgeEtAuFromageDeChèvre`
+- [Tartelettes aux champignons et chorizo](docs/recettes/entrees/tartelettes-aux-champignons-et-chorizo.md) ← `Entrées.TartelettesAuxChampignonsEtChorizo`
+- [Tartelettes aux figues, fromage bleu et bacon](docs/recettes/entrees/tartelettes-aux-figues-fromage-bleu-et-bacon.md) ← `Entrées.TartelettesAuxFiguesFromageBleuEtBacon`
+- [Tortilla espagnole](docs/recettes/entrees/tortilla-espagnole.md) ← `Entrées.TortillaEspagnole`
+- [Trempette au fromage et à la confiture de poivrons](docs/recettes/entrees/trempette-au-fromage-et-a-la-confiture-de-poivrons.md) ← `Entrées.TrempetteAuFromageEtÀLaConfitureDePoivrons`
+- [Trempette aux palourdes](docs/recettes/entrees/trempette-aux-palourdes.md) ← `Entrées.TrempetteAuxPalourdes`
+- [Trempette mexicaine multicouches](docs/recettes/entrees/trempette-mexicaine-multicouches.md) ← `Entrées.TrempetteMexicaineMulticouches`
+- [Beignes](docs/recettes/desserts/beignes.md) ← `Main.Beignes`
+- [Beignes aux patates](docs/recettes/desserts/beignes-aux-patates.md) ← `Main.BeignesAuxPatates`
+- [Beignes à la levure](docs/recettes/desserts/beignes-a-la-levure.md) ← `Main.BeignesÀLaLevure`
+- [Biscuits à la cuiller](docs/recettes/desserts/biscuits-a-la-cuiller.md) ← `Main.BiscuitsÀLaCuiller`
+- [Bûche aux marrons et aux poires](docs/recettes/desserts/buche-aux-marrons-et-aux-poires.md) ← `Main.BûcheAuxMarronsEtAuxPoires`
+- [Bûche à la crème de marrons](docs/recettes/desserts/buche-a-la-creme-de-marrons.md) ← `Main.BûcheÀLaCrèmeDeMarrons`
+- [Caramel au babeurre](docs/recettes/desserts/caramel-au-babeurre.md) ← `Main.CaramelAuBabeurre`
+- [Charlotte aux fraises](docs/recettes/desserts/charlotte-aux-fraises.md) ← `Main.CharlotteAuxFraises`
+- [Clafoutis aux cerises](docs/recettes/desserts/clafoutis-aux-cerises.md) ← `Main.ClafoutisAuxCerises`
+- [Croustade aux pommes](docs/recettes/desserts/croustade-aux-pommes.md) ← `Main.CroustadeAuxPommes`
+- [Crème glacée](docs/recettes/desserts/creme-glacee.md) ← `Main.CrèmeGlacéeBase`
+- [Dentelles dorées](docs/recettes/desserts/dentelles-dorees.md) ← `Main.DentellesDorées`
+- [Dulce de coco](docs/recettes/desserts/dulce-de-coco.md) ← `Main.DulceDeCoco`
+- [Fraisier](docs/recettes/desserts/fraisier.md) ← `Main.Fraisier`
+- [Fudge chaud](docs/recettes/desserts/fudge-chaud.md) ← `Main.FudgeChaud`
+- [Gaufrettes au chocolat](docs/recettes/desserts/gaufrettes-au-chocolat.md) ← `Main.GaufrettesAuChocolat`
+- [Glaçage chantilly-mascarpone](docs/recettes/desserts/glacage-chantilly-mascarpone.md) ← `Main.GlaçageChantilly-mascarpone`
+- [Gâteau aux carottes](docs/recettes/desserts/gateau-aux-carottes.md) ← `Main.GâteauAuxCarottes`
+- [Gâteau mille-crêpes](docs/recettes/desserts/gateau-mille-crepes.md) ← `Main.GâteauMille-crêpes`
+- [Gâteau russe au miel](docs/recettes/desserts/gateau-russe-au-miel.md) ← `Main.GâteauRusseAuMiel`
+- [Gâteau tres lèche](docs/recettes/desserts/gateau-tres-leche.md) ← `Main.GâteauTresLèche`
+- [Gâteau à la crème glacée](docs/recettes/desserts/gateau-a-la-creme-glacee.md) ← `Main.GâteauÀLaCrèmeGlacée`
+- [Génoise](docs/recettes/desserts/genoise.md) ← `Main.Génoise`
+- [Madeleines](docs/recettes/desserts/madeleines.md) ← `Main.Madeleines`
+- [Mousse aux fraises](docs/recettes/desserts/mousse-aux-fraises.md) ← `Main.MousseAuxFraises`
+- [Pouding aux pêches](docs/recettes/desserts/pouding-aux-peches.md) ← `Main.PoudingAuxPêches`
+- [Tapioca - Antonio](docs/recettes/desserts/tapioca-antonio.md) ← `Main.Tapioca-Antonio`
+- [Tiramisu blanc](docs/recettes/desserts/tiramisu-blanc.md) ← `Main.TiramisuBlanc`
+- [Tiramisu reconstruit à la mangue](docs/recettes/desserts/tiramisu-reconstruit-a-la-mangue.md) ← `Main.TiramisuReconstruitÀLaMangue`
+- [Éclair géant au chocolat](docs/recettes/desserts/eclair-geant-au-chocolat.md) ← `Main.ÉclairGéantAuChocolat`
+- [Arepa](docs/recettes/pains/arepa.md) ← `Pains.Arepa`
+- [Baguette cubaine](docs/recettes/pains/baguette-cubaine.md) ← `Pains.BaguetteCubaine`
+- [Brioche à la cannelle](docs/recettes/pains/brioche-a-la-cannelle.md) ← `Pains.BriocheÀLaCannelle`
+- [Focaccia au robot boulangeur](docs/recettes/pains/focaccia-au-robot-boulangeur.md) ← `Pains.FocacciaAuRobotBoulangeur`
+- [Focaccia sans pétrissage](docs/recettes/pains/focaccia-sans-petrissage.md) ← `Pains.FocacciaSansPétrissage`
+- [Muffins anglais](docs/recettes/pains/muffins-anglais.md) ← `Pains.MuffinsAnglais`
+- [Naan](docs/recettes/pains/naan.md) ← `Pains.Naan`
+- [Noeuds à l'ail](docs/recettes/pains/noeuds-a-l-ail.md) ← `Pains.NoeudsÀLail`
+- [Pain au lait asiatique](docs/recettes/pains/pain-au-lait-asiatique.md) ← `Pains.PainAuLaitAsiatique`
+- [Pain au lait condensé sucré](docs/recettes/pains/pain-au-lait-condense-sucre.md) ← `Pains.PainAuLaitCondenséSucré`
+- [Pain au levain](docs/recettes/pains/pain-au-levain.md) ← `Pains.PainAuLevain`
+- [Pain au levain (Pains)](docs/recettes/pains/pain-au-levain-pains.md) ← `Pains.PainAuLevainOptimisé`
+- [Pain beurre - Martinique](docs/recettes/pains/pain-beurre-martinique.md) ← `Pains.PainBeurre-Martinique`
+- [Pain ciabatta](docs/recettes/pains/pain-ciabatta.md) ← `Pains.PainCiabatta`
+- [Pain cubain](docs/recettes/pains/pain-cubain.md) ← `Pains.PainCubainOptimisé`
+- [Pain de ménage](docs/recettes/pains/pain-de-menage.md) ← `Pains.PainDeMénage`
+- [Pain de seigle danois au levain](docs/recettes/pains/pain-de-seigle-danois-au-levain.md) ← `Pains.PainDeSeigleDanoisAuLevainRugbrød`
+- [Pain pita](docs/recettes/pains/pain-pita.md) ← `Pains.PainPita`
+- [Petits pains au lait](docs/recettes/pains/petits-pains-au-lait.md) ← `Pains.PetitsPainsAuLait`
+- [Petits pains au lait chinois](docs/recettes/pains/petits-pains-au-lait-chinois.md) ← `Pains.PetitsPainsAuLaitChinois`
+- [Pita grecque](docs/recettes/pains/pita-grecque.md) ← `Pains.PitaGrecque`
+- [Pizza cubaine](docs/recettes/pains/pizza-cubaine.md) ← `Pains.PizzaCubaine`
+- [Pizza libanaise](docs/recettes/pains/pizza-libanaise.md) ← `Pains.PizzaLibanaise`
+- [Pâte à pizza](docs/recettes/pains/pate-a-pizza.md) ← `Pains.PâteÀPizza`
+- [Pâte à pizza - fermentation longue](docs/recettes/pains/pate-a-pizza-fermentation-longue.md) ← `Pains.PâteÀPizza-FermentationLongue`
+- [Pâte à pizza - sans pétrissage](docs/recettes/pains/pate-a-pizza-sans-petrissage.md) ← `Pains.PâteÀPizza-SansPétrissage`
+- [Tortillas de blé](docs/recettes/pains/tortillas-de-ble.md) ← `Pains.TortillasDeBlé`
+- [Ailes de poulet à la friteuse à air](docs/recettes/plats/ailes-de-poulet-a-la-friteuse-a-air.md) ← `Plats.AilesDePouletÀLaFriteuseÀAir`
+- [Boeuf effiloché à la barbacoa](docs/recettes/plats/boeuf-effiloche-a-la-barbacoa.md) ← `Plats.BoeufEffilochéÀLaBarbacoa`
+- [Boulettes de viande à la coréenne](docs/recettes/plats/boulettes-de-viande-a-la-coreenne.md) ← `Plats.BoulettesDeViandeÀLaCoréenne`
+- [Casserole de fruits de mer](docs/recettes/plats/casserole-de-fruits-de-mer.md) ← `Plats.CasseroleDeFruitsDeMer`
+- [Chou et saucisse](docs/recettes/plats/chou-et-saucisse.md) ← `Plats.ChouEtSaucisse`
+- [Congri](docs/recettes/plats/congri.md) ← `Plats.Congri`
+- [Couscous à la viande](docs/recettes/plats/couscous-a-la-viande.md) ← `Plats.CouscousÀLaViande`
+- [Crème et boeuf](docs/recettes/plats/creme-et-boeuf.md) ← `Plats.CrèmeEtBoeuf`
+- [Crêpes aux crevettes et oignons verts](docs/recettes/plats/crepes-aux-crevettes-et-oignons-verts.md) ← `Plats.CrêpesAuxCrevettesEtOignonsVerts`
+- [Côtes levées - sous-vide](docs/recettes/plats/cotes-levees-sous-vide.md) ← `Plats.CôtesLevées-Sous-vide`
+- [Empanada gallega](docs/recettes/plats/empanada-gallega.md) ← `Plats.EmpanadaGallega`
+- [Filets de porc à la chinoise](docs/recettes/plats/filets-de-porc-a-la-chinoise.md) ← `Plats.FiletsDePorcÀLaChinoise`
+- [Fèves au lard sans trempage](docs/recettes/plats/feves-au-lard-sans-trempage.md) ← `Plats.FèvesAuLardSansTrempage`
+- [Fèves noires en sauce](docs/recettes/plats/feves-noires-en-sauce.md) ← `Plats.FèvesNoiresEnSauce`
+- [Gigot d'agneau au miel](docs/recettes/plats/gigot-d-agneau-au-miel.md) ← `Plats.GigotDagneauAuMiel`
+- [Gilgeori - sandwich au chou](docs/recettes/plats/gilgeori-sandwich-au-chou.md) ← `Plats.Gilgeori-SandwichAuChou`
+- [Gratin dauphinois](docs/recettes/plats/gratin-dauphinois.md) ← `Plats.GratinDauphinois`
+- [Guibanitza](docs/recettes/plats/guibanitza.md) ← `Plats.Guibanitza`
+- [Hamburger végétarien](docs/recettes/plats/hamburger-vegetarien.md) ← `Plats.HamburgerVégétarien`
+- [Linguines aux escargots et à la crème de brie](docs/recettes/plats/linguines-aux-escargots-et-a-la-creme-de-brie.md) ← `Plats.LinguinesAuxEscargotsEtÀLaCrèmeDeBrie`
+- [Nouilles asiatiques froides au sésame](docs/recettes/plats/nouilles-asiatiques-froides-au-sesame.md) ← `Plats.NouillesAsiatiquesFroidesAuSésame`
+- [Pain de viande italien](docs/recettes/plats/pain-de-viande-italien.md) ← `Plats.PainDeViandeItalien`
+- [Pain de viande Wellington farci à l'oeuf](docs/recettes/plats/pain-de-viande-wellington-farci-a-l-oeuf.md) ← `Plats.PainDeViandeWellingtonFarciÀLoeuf`
+- [Pain sandwich](docs/recettes/plats/pain-sandwich.md) ← `Plats.PainSandwich`
+- [Poitrine de boeuf à la mijoteuse](docs/recettes/plats/poitrine-de-boeuf-a-la-mijoteuse.md) ← `Plats.PoitrineDeBoeufÀLaMijoteuse`
+- [Pollo a la crema](docs/recettes/plats/pollo-a-la-crema.md) ← `Plats.PolloALaCrema`
+- [Porc au vin et aux olives](docs/recettes/plats/porc-au-vin-et-aux-olives.md) ← `Plats.PorcAuVinEtAuxOlives`
+- [Poulet au beurre](docs/recettes/plats/poulet-au-beurre.md) ← `Plats.PouletAuBeurre`
+- [Poulet chasseur](docs/recettes/plats/poulet-chasseur.md) ← `Plats.PouletChasseur`
+- [Poulet de Cornouailles à la brique](docs/recettes/plats/poulet-de-cornouailles-a-la-brique.md) ← `Plats.PouletDeCornouaillesÀLaBrique`
+- [Poulet frit](docs/recettes/plats/poulet-frit.md) ← `Plats.PouletFrit`
+- [Poulet pané - friteuse à air](docs/recettes/plats/poulet-pane-friteuse-a-air.md) ← `Plats.PouletPané-FriteuseÀAir`
+- [Poulet satay](docs/recettes/plats/poulet-satay.md) ← `Plats.PouletSatay`
+- [Poulet sauté à la chinoise](docs/recettes/plats/poulet-saute-a-la-chinoise.md) ← `Plats.PouletSautéÀLaChinoise`
+- [Pâte au yogourt](docs/recettes/plats/pate-au-yogourt.md) ← `Plats.PâteAuYogourt`
+- [Pâtes maison aux oeufs](docs/recettes/plats/pates-maison-aux-oeufs.md) ← `Plats.PâtesMaisonAuxOeufs`
+- [Pâtes à l’encre de seiche aux fruits de mer et au chorizo](docs/recettes/plats/pates-a-lencre-de-seiche-aux-fruits-de-mer-et-au-chorizo.md) ← `Plats.PâtesÀL’encreDeSeicheAuxFruitsDeMerEtAuChorizo`
+- [Pâtés au poulet](docs/recettes/plats/pates-au-poulet.md) ← `Plats.PâtésAuPoulet`
+- [Pâté à la bière, au boeuf et aux champignons](docs/recettes/plats/pate-a-la-biere-au-boeuf-et-aux-champignons.md) ← `Plats.PâtéÀLaBièreAuBoeufEtAuxChampignons`
+- [Quiche épaisse aux patates douces et au poireau](docs/recettes/plats/quiche-epaisse-aux-patates-douces-et-au-poireau.md) ← `Plats.QuicheÉpaisseAuxPatatesDoucesEtAuPoireau`
+- [Ragoût de boulettes aux pêches](docs/recettes/plats/ragout-de-boulettes-aux-peches.md) ← `Plats.RagoûtDeBoulettesAuxPêches`
+- [Ragoût de boulettes de maman](docs/recettes/plats/ragout-de-boulettes-de-maman.md) ← `Plats.RagoûtDeBoulettesDeMaman`
+- [Ragoût de boulettes et de pattes](docs/recettes/plats/ragout-de-boulettes-et-de-pattes.md) ← `Plats.RagoûtDeBoulettesEtDePattes`
+- [Ragoût de fèves et de saucisses](docs/recettes/plats/ragout-de-feves-et-de-saucisses.md) ← `Plats.RagoûtDeFèvesEtDeSaucisses`
+- [Ragoût de jambon et de lentilles](docs/recettes/plats/ragout-de-jambon-et-de-lentilles.md) ← `Plats.RagoûtDeJambonEtDeLentilles`
+- [Ragoût de pois chiches et porc](docs/recettes/plats/ragout-de-pois-chiches-et-porc.md) ← `Plats.RagoûtDePoisChichesEtPorc`
+- [Ragoût de porc et de haricots verts et jaunes](docs/recettes/plats/ragout-de-porc-et-de-haricots-verts-et-jaunes.md) ← `Plats.RagoûtDePorcEtDeHaricotsVertsEtJaunes`
+- [Ragoût de veau à la méditerranéenne](docs/recettes/plats/ragout-de-veau-a-la-mediterraneenne.md) ← `Plats.RagoûtDeVeauÀLaMéditerranéenne`
+- [Ropa vieja sous vide](docs/recettes/plats/ropa-vieja-sous-vide.md) ← `Plats.RopaViejaSousVide`
+- [Salade tiède de patates et de bette à carte](docs/recettes/plats/salade-tiede-de-patates-et-de-bette-a-carte.md) ← `Plats.SaladeTièdeDePatatesEtDeBetteÀCarte`
+- [Sauce rosée au Boursin](docs/recettes/plats/sauce-rosee-au-boursin.md) ← `Plats.SauceRoséeAuBoursin`
+- [Sauce à spaghetti de Lise Laquerre](docs/recettes/plats/sauce-a-spaghetti-de-lise-laquerre.md) ← `Plats.SauceÀSpaghettiDeLiseLaquerre`
+- [Seitan](docs/recettes/plats/seitan.md) ← `Plats.Seitan`
+- [Seitan v2](docs/recettes/plats/seitan-v2.md) ← `Plats.SeitanV2`
+- [Spaghetti à la bolognaise](docs/recettes/plats/spaghetti-a-la-bolognaise.md) ← `Plats.SpaghettiÀLaBolognaise`
+- [Steak haché](docs/recettes/plats/steak-hache.md) ← `Plats.SteakHaché`
+- [Tarte flambée](docs/recettes/plats/tarte-flambee.md) ← `Plats.TarteFlambée`
+- [Tartinade de thon](docs/recettes/plats/tartinade-de-thon.md) ← `Plats.TartinadeDeThon`
+- [Bortsch blanc](docs/recettes/soupes/bortsch-blanc.md) ← `Soupes.BortschBlanc`
+- [Sopa azteca](docs/recettes/soupes/sopa-azteca.md) ← `Soupes.SopaAzteca`
+- [Soupe aux poivrons](docs/recettes/soupes/soupe-aux-poivrons.md) ← `Soupes.SoupeAuxPoivrons`
+- [Soupe aux tortillas](docs/recettes/soupes/soupe-aux-tortillas.md) ← `Soupes.SoupeAuxTortillas`
+- [Soupe d'automne](docs/recettes/soupes/soupe-d-automne.md) ← `Soupes.SoupeDautomne`
+- [Soupe de poissons et fruits de mer](docs/recettes/soupes/soupe-de-poissons-et-fruits-de-mer.md) ← `Soupes.SoupeDePoissonsEtFruitsDeMer`
+- [Costarde](docs/recettes/desserts/costarde.md) ← `Thermomix.Costarde`
+- [Crème de courgettes](docs/recettes/soupes/creme-de-courgettes.md) ← `Thermomix.CrèmeDeCourgettes`
+- [Crème glacée (Thermomix)](docs/recettes/desserts/creme-glacee-thermomix.md) ← `Thermomix.CrèmeGlacée`
+- [Mousse aux fraises (Thermomix)](docs/recettes/desserts/mousse-aux-fraises-thermomix.md) ← `Thermomix.MousseAuxFraises`
+- [Mousse de foies de volaille](docs/recettes/entrees/mousse-de-foies-de-volaille.md) ← `Thermomix.MousseDeFoiesDeVolaille`
+- [Pan de Gloria](docs/recettes/desserts/pan-de-gloria.md) ← `Thermomix.PanDeGloria`
