@@ -1,10 +1,10 @@
 ---
-title: "Pain au levain (Pains)"
+title: "Pain au levain (optimisé)"
 pmwiki: "Pains.PainAuLevainOptimisé"
 date_ajout: 2026-12-15
 ---
 
-# Pain au levain (Pains)
+# Pain au levain (optimisé)
 
 ## Ingrédients
 
