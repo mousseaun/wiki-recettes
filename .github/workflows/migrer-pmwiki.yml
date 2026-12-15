@@ -1,8 +1,11 @@
 # Migration ponctuelle des recettes de l'ancien PmWiki (normandmousseau.com/wiki).
-# Lancement manuel : onglet Actions > « Migrer le PmWiki » > Run workflow.
+# Lancement : onglet Actions > « Migrer le PmWiki » > Run workflow,
+# ou pousser sur la branche lancer-migration (un fichier .migration-limite peut y fixer N).
 # Le résultat est poussé sur la branche migration-pmwiki, pour relecture avant fusion.
 name: Migrer le PmWiki
 on:
+  push:
+    branches: [lancer-migration]
   workflow_dispatch:
     inputs:
       limite:
@@ -23,8 +26,10 @@ jobs:
       - run: pip install -r requirements.txt
       - name: Migrer
         run: |
-          if [ -n "${{ inputs.limite }}" ]; then
-            python scripts/migrer_pmwiki.py --limite "${{ inputs.limite }}"
+          LIMITE="${{ inputs.limite }}"
+          [ -z "$LIMITE" ] && [ -f .migration-limite ] && LIMITE=$(cat .migration-limite)
+          if [ -n "$LIMITE" ]; then
+            python scripts/migrer_pmwiki.py --limite "$LIMITE"
           else
             python scripts/migrer_pmwiki.py
           fi
