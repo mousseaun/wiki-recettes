@@ -1,0 +1,40 @@
+# Migration ponctuelle des recettes de l'ancien PmWiki (normandmousseau.com/wiki).
+# Lancement manuel : onglet Actions > « Migrer le PmWiki » > Run workflow.
+# Le résultat est poussé sur la branche migration-pmwiki, pour relecture avant fusion.
+name: Migrer le PmWiki
+on:
+  workflow_dispatch:
+    inputs:
+      limite:
+        description: "Nombre maximal de recettes (vide = toutes)"
+        required: false
+        default: ""
+permissions:
+  contents: write
+jobs:
+  migrer:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: 3.x
+      - run: pip install -r requirements.txt
+      - name: Migrer
+        run: |
+          if [ -n "${{ inputs.limite }}" ]; then
+            python scripts/migrer_pmwiki.py --limite "${{ inputs.limite }}"
+          else
+            python scripts/migrer_pmwiki.py
+          fi
+      - name: Vérifier que le site se construit
+        run: mkdocs build --strict
+      - name: Pousser sur la branche migration-pmwiki
+        run: |
+          git config user.name github-actions[bot]
+          git config user.email 41898282+github-actions[bot]@users.noreply.github.com
+          git checkout -B migration-pmwiki
+          git add docs migration-pmwiki.md
+          git commit -m "Migration des recettes du PmWiki" || echo "Rien à valider"
+          git push -f origin migration-pmwiki
