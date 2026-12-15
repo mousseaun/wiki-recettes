@@ -1,0 +1,155 @@
+/* Couleurs et police inspirées du wiki PmWiki d'origine (thème « abitmodern ») :
+   gris #666 pour l'en-tête et le menu, taupe #92847b, liens #6799b1, Verdana. */
+:root {
+  --md-text-font-family: Verdana, Tahoma, Arial, Helvetica, sans-serif;
+}
+[data-md-color-primary="custom"] {
+  --md-primary-fg-color: #666666;
+  --md-primary-fg-color--light: #838f96;
+  --md-primary-fg-color--dark: #4d4d4d;
+}
+[data-md-color-accent="custom"] {
+  --md-accent-fg-color: #92847b;
+  --md-accent-fg-color--transparent: #92847b1a;
+}
+[data-md-color-scheme="default"] {
+  --md-typeset-a-color: #6799b1;
+  --md-default-bg-color: #ffffff;
+}
+[data-md-color-scheme="slate"] {
+  --md-typeset-a-color: #8fb8cc;
+}
+/* Fond taupe autour de la page, comme l'original */
+@media screen and (min-width: 60em) {
+  body[data-md-color-scheme="default"] { background: #92847b; }
+  [data-md-color-scheme="default"] .md-main { background: transparent; }
+  [data-md-color-scheme="default"] .md-main__inner {
+    background: #fff;
+    margin-top: 0;
+    padding-top: 1.2rem;
+  }
+  [data-md-color-scheme="default"] .md-sidebar--primary .md-nav__link { color: #333; }
+}
+
+/* Fiche résumé (portions, temps) */
+.fiche-recette {
+  padding: .6rem .9rem;
+  border-left: .2rem solid var(--md-accent-fg-color);
+  background: var(--md-code-bg-color);
+  font-size: .75rem;
+}
+
+/* Photo de la recette */
+.md-typeset img.photo-recette {
+  width: 100%;
+  max-height: 22rem;
+  object-fit: cover;
+  border-radius: .2rem;
+}
+
+/* Ingrédients : tableau zébré à 3 colonnes (quantité | unité | ingrédient), comme la
+   table « zebra » d'origine. Le tableau est produit par hooks/ingredients.py. */
+.md-typeset .ingredients table:not([class]) {
+  display: table;
+  width: 100%;
+  margin: .3em 0 1em;
+  border: none;
+  border-radius: 0;
+  box-shadow: none;
+  font-size: .8rem;
+}
+.md-typeset .ingredients .md-typeset__scrollwrap { margin: 0; }
+.md-typeset .ingredients .md-typeset__table { display: block; width: 100%; padding: 0; }
+.md-typeset .ingredients table:not([class]) { table-layout: fixed; }
+.md-typeset .ingredients table:not([class]) thead { display: none; }
+.md-typeset .ingredients table:not([class]) td {
+  padding: .3rem .6rem;
+  border: none;
+  vertical-align: top;
+}
+.md-typeset .ingredients table:not([class]) td:nth-child(1) { width: 4.5em; text-align: right; white-space: nowrap; }
+.md-typeset .ingredients table:not([class]) td:nth-child(2) { width: 8em; color: var(--md-default-fg-color--light); }
+.md-typeset .ingredients table:not([class]) tbody tr:nth-child(odd) { background: var(--md-default-fg-color--lightest); }
+.md-typeset .ingredients table:not([class]) tbody tr:hover { box-shadow: none; }
+
+/* Listes de recettes des pages de catégories, sobres comme sur le PmWiki */
+.md-typeset .liste-recettes ul { list-style: none; margin-left: 0; }
+.md-typeset .liste-recettes li { margin: 0 0 .25em 0; }
+.md-typeset .liste-recettes h2 { margin-top: 1.2em; }
+
+/* Menu de gauche toujours visible (Material le replie en tiroir sous 76.25em).
+   Sous 45em (téléphones), on garde le tiroir et le bouton menu. */
+@media screen and (min-width: 45em) and (max-width: 76.2344em) {
+  .md-header__button[for="__drawer"] { display: none; }
+  .md-main__inner { display: flex; }
+  .md-sidebar--primary {
+    position: sticky;
+    top: 2.4rem;
+    left: auto;
+    z-index: auto;
+    width: 11rem;
+    height: calc(100vh - 2.4rem);
+    flex-shrink: 0;
+    align-self: flex-start;
+    transform: none;
+    background: transparent;
+    box-shadow: none;
+  }
+  .md-sidebar--primary .md-sidebar__scrollwrap {
+    position: static;
+    height: 100%;
+    width: auto;
+    background: transparent;
+    overflow-y: auto;
+  }
+  .md-sidebar--primary .md-nav--primary > .md-nav__title { display: none; }
+  .md-sidebar--primary .md-nav--primary .md-nav__list { padding: 0 .6rem; }
+  .md-sidebar--primary .md-nav__link { color: var(--md-default-fg-color); }
+  .md-sidebar--primary .md-nav__link--active { color: var(--md-typeset-a-color); }
+  .md-sidebar--primary .md-nav__source { display: none; }
+  .md-content { min-width: 0; }
+  [data-md-toggle="drawer"]:checked ~ .md-overlay { display: none; }
+  /* Pas de sous-panneaux coulissants : les catégories n'ont pas de sous-menu. */
+  .md-sidebar--primary .md-nav--primary .md-nav__item > .md-nav { display: none; }
+  .md-sidebar--primary .md-nav__icon { display: none; }
+  .md-sidebar--primary .md-nav__item { padding: 0; }
+  .md-sidebar--primary .md-nav__link { margin-top: .5em; padding: 0; }
+  .md-sidebar--primary .md-nav--primary .md-nav__item { border-top: none; }
+}
+
+/* Colonne de gauche en panneau gris foncé, comme le PmWiki (#666, texte clair),
+   bien séparée du contenu, à toutes les largeurs où elle est affichée. */
+@media screen and (min-width: 45em) {
+  .md-sidebar--primary .md-sidebar__scrollwrap { background: transparent !important; }
+  .md-sidebar--primary .md-sidebar__inner,
+  .md-sidebar--primary .md-nav--primary { position: static !important; transform: none !important; }
+  .md-sidebar--primary .md-nav--primary {
+    background: #666 !important;
+    border-radius: .2rem;
+    margin: .6rem .4rem 0 0;
+    overflow: hidden;
+  }
+  .md-sidebar--primary .md-nav--primary > .md-nav__title { display: none; }
+  .md-sidebar--primary .md-nav__list { padding: 0 !important; background: transparent !important; }
+  .md-sidebar--primary .md-nav__item { padding: 0 !important; border: none !important; border-bottom: 1px solid #5a5a5a !important; }
+  .md-sidebar--primary .md-nav__item:last-child { border-bottom: none; }
+  .md-sidebar--primary .md-nav__link,
+  .md-sidebar--primary .md-nav__container > .md-nav__link {
+    display: block;
+    margin: 0 !important;
+    padding: .45rem .8rem !important;
+    color: #eee !important;
+  }
+  .md-sidebar--primary .md-nav__container { display: block; }
+  .md-sidebar--primary .md-nav__link:hover,
+  .md-sidebar--primary .md-nav__link--active,
+  .md-sidebar--primary .md-nav__link.categorie-courante {
+    background: #4d4d4d;
+    color: #fff !important;
+  }
+  .md-sidebar--primary .md-nav__link--active,
+  .md-sidebar--primary .md-nav__link.categorie-courante { font-weight: 700; }
+  .md-sidebar--primary .md-nav__item > .md-nav,
+  .md-sidebar--primary .md-nav__icon,
+  .md-sidebar--primary .md-nav__source { display: none !important; }
+}
