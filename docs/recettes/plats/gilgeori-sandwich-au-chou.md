@@ -1,7 +1,6 @@
 ---
 title: "Gilgeori - sandwich au chou"
-tags:
-  - "sandwichs et autres"
+section: "Sandwichs et autres"
 pmwiki: "Plats.Gilgeori-SandwichAuChou"
 date_ajout: 2026-12-15
 ---

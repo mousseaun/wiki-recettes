@@ -1,7 +1,6 @@
 ---
 title: "Pâtes maison aux oeufs"
-tags:
-  - "plats cuisinés"
+section: "Plats cuisinés"
 pmwiki: "Plats.PâtesMaisonAuxOeufs"
 date_ajout: 2026-12-15
 ---

@@ -1,7 +1,6 @@
 ---
 title: "Couscous à la viande"
-tags:
-  - "plats cuisinés"
+section: "Plats cuisinés"
 pmwiki: "Plats.CouscousÀLaViande"
 date_ajout: 2026-12-15
 ---

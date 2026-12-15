@@ -1,7 +1,6 @@
 ---
 title: "Quiche épaisse aux patates douces et au poireau"
-tags:
-  - "plats cuisinés"
+section: "Plats cuisinés"
 pmwiki: "Plats.QuicheÉpaisseAuxPatatesDoucesEtAuPoireau"
 date_ajout: 2026-12-15
 ---

@@ -1,7 +1,6 @@
 ---
 title: "Poulet chasseur"
-tags:
-  - "plats cuisinés"
+section: "Plats cuisinés"
 pmwiki: "Plats.PouletChasseur"
 date_ajout: 2026-12-15
 ---

@@ -1,7 +1,6 @@
 ---
 title: "Casserole de fruits de mer"
-tags:
-  - "plats cuisinés"
+section: "Plats cuisinés"
 pmwiki: "Plats.CasseroleDeFruitsDeMer"
 date_ajout: 2026-12-15
 ---

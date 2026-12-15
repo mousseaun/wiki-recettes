@@ -1,7 +1,6 @@
 ---
 title: "Crêpes aux crevettes et oignons verts"
-tags:
-  - "plats cuisinés"
+section: "Plats cuisinés"
 pmwiki: "Plats.CrêpesAuxCrevettesEtOignonsVerts"
 date_ajout: 2026-12-15
 ---

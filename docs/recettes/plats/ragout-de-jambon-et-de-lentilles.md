@@ -1,7 +1,6 @@
 ---
 title: "Ragoût de jambon et de lentilles"
-tags:
-  - "plats à la mijoteuse"
+section: "Plats à la mijoteuse"
 pmwiki: "Plats.RagoûtDeJambonEtDeLentilles"
 date_ajout: 2026-12-15
 ---

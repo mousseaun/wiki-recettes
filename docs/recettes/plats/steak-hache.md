@@ -1,7 +1,6 @@
 ---
 title: "Steak haché"
-tags:
-  - "plats cuisinés"
+section: "Plats cuisinés"
 pmwiki: "Plats.SteakHaché"
 date_ajout: 2026-12-15
 ---

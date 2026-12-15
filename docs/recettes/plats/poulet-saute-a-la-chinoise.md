@@ -1,7 +1,6 @@
 ---
 title: "Poulet sauté à la chinoise"
-tags:
-  - "plats cuisinés"
+section: "Plats cuisinés"
 pmwiki: "Plats.PouletSautéÀLaChinoise"
 date_ajout: 2026-12-15
 ---

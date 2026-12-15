@@ -1,7 +1,6 @@
 ---
 title: "Pain de viande italien"
-tags:
-  - "plats cuisinés"
+section: "Plats cuisinés"
 pmwiki: "Plats.PainDeViandeItalien"
 date_ajout: 2026-12-15
 ---

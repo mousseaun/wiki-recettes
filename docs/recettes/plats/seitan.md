@@ -1,7 +1,6 @@
 ---
 title: "Seitan"
-tags:
-  - "plats végétariens"
+section: "Plats végétariens"
 pmwiki: "Plats.Seitan"
 date_ajout: 2026-12-15
 ---

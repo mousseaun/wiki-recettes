@@ -1,7 +1,6 @@
 ---
 title: "Boeuf effiloché à la barbacoa"
-tags:
-  - "plats cuisinés"
+section: "Plats cuisinés"
 pmwiki: "Plats.BoeufEffilochéÀLaBarbacoa"
 date_ajout: 2026-12-15
 ---

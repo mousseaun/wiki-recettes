@@ -1,7 +1,6 @@
 ---
 title: "Linguines aux escargots et à la crème de brie"
-tags:
-  - "plats cuisinés"
+section: "Plats cuisinés"
 pmwiki: "Plats.LinguinesAuxEscargotsEtÀLaCrèmeDeBrie"
 date_ajout: 2026-12-15
 ---

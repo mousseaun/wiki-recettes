@@ -1,7 +1,6 @@
 ---
 title: "Pâtés au poulet"
-tags:
-  - "plats cuisinés"
+section: "Plats cuisinés"
 pmwiki: "Plats.PâtésAuPoulet"
 date_ajout: 2026-12-15
 ---

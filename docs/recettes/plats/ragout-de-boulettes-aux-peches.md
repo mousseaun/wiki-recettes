@@ -1,7 +1,6 @@
 ---
 title: "Ragoût de boulettes aux pêches"
-tags:
-  - "plats cuisinés"
+section: "Plats cuisinés"
 pmwiki: "Plats.RagoûtDeBoulettesAuxPêches"
 date_ajout: 2026-12-15
 ---

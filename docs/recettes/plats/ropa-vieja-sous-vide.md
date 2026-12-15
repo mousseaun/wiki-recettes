@@ -1,7 +1,6 @@
 ---
 title: "Ropa vieja sous vide"
-tags:
-  - "plats cuisinés"
+section: "Plats cuisinés"
 pmwiki: "Plats.RopaViejaSousVide"
 date_ajout: 2026-12-15
 ---

@@ -1,7 +1,6 @@
 ---
 title: "Côtes levées - sous-vide"
-tags:
-  - "plats cuisinés"
+section: "Plats cuisinés"
 pmwiki: "Plats.CôtesLevées-Sous-vide"
 date_ajout: 2026-12-15
 ---

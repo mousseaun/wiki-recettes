@@ -1,7 +1,6 @@
 ---
 title: "Sauce à spaghetti de Lise Laquerre"
-tags:
-  - "plats cuisinés"
+section: "Plats cuisinés"
 pmwiki: "Plats.SauceÀSpaghettiDeLiseLaquerre"
 date_ajout: 2026-12-15
 ---

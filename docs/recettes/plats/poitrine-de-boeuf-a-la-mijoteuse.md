@@ -1,7 +1,6 @@
 ---
 title: "Poitrine de boeuf à la mijoteuse"
-tags:
-  - "plats cuisinés"
+section: "Plats cuisinés"
 pmwiki: "Plats.PoitrineDeBoeufÀLaMijoteuse"
 date_ajout: 2026-12-15
 ---

@@ -1,7 +1,6 @@
 ---
 title: "Pâtes à l’encre de seiche aux fruits de mer et au chorizo"
-tags:
-  - "plats cuisinés"
+section: "Plats cuisinés"
 pmwiki: "Plats.PâtesÀL’encreDeSeicheAuxFruitsDeMerEtAuChorizo"
 date_ajout: 2026-12-15
 ---

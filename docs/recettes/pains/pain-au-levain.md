@@ -1,5 +1,6 @@
 ---
 title: "Pain au levain"
+section: "Machine à pain"
 pmwiki: "Pains.PainAuLevain"
 date_ajout: 2026-12-15
 ---

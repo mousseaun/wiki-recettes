@@ -1,7 +1,6 @@
 ---
 title: "Nouilles asiatiques froides au sésame"
-tags:
-  - "plats cuisinés"
+section: "Plats cuisinés"
 pmwiki: "Plats.NouillesAsiatiquesFroidesAuSésame"
 date_ajout: 2026-12-15
 ---

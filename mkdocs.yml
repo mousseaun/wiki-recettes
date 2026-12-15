@@ -40,6 +40,9 @@ plugins:
   - tags
   - awesome-nav
 
+hooks:
+  - hooks/liste_recettes.py   # listes de recettes des pages de catégories
+
 extra_css:
   - stylesheets/recettes.css
 
@@ -57,5 +60,6 @@ markdown_extensions:
       emoji_index: !!python/name:material.extensions.emoji.twemoji
       emoji_generator: !!python/name:material.extensions.emoji.to_svg
 
-# L'ordre du menu est défini dans docs/.nav.yml ; une nouvelle recette
-# apparaît automatiquement dans sa catégorie.
+# Le menu de gauche ne montre que les catégories (docs/.nav.yml et
+# docs/recettes/*/.nav.yml) ; chaque page de catégorie liste ses recettes au
+# centre, automatiquement (hooks/liste_recettes.py).

@@ -1,7 +1,6 @@
 ---
 title: "Ragoût de porc et de haricots verts et jaunes"
-tags:
-  - "plats cuisinés"
+section: "Plats cuisinés"
 pmwiki: "Plats.RagoûtDePorcEtDeHaricotsVertsEtJaunes"
 date_ajout: 2026-12-15
 ---

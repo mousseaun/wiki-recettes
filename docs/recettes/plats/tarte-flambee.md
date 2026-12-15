@@ -1,7 +1,6 @@
 ---
 title: "Tarte flambée"
-tags:
-  - "plats cuisinés"
+section: "Plats cuisinés"
 pmwiki: "Plats.TarteFlambée"
 date_ajout: 2026-12-15
 ---

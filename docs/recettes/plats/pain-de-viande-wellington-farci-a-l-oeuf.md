@@ -1,7 +1,6 @@
 ---
 title: "Pain de viande Wellington farci à l'oeuf"
-tags:
-  - "plats cuisinés"
+section: "Plats cuisinés"
 pmwiki: "Plats.PainDeViandeWellingtonFarciÀLoeuf"
 date_ajout: 2026-12-15
 ---

@@ -1,0 +1,4 @@
+# Seule la page de catégorie apparaît dans le menu de gauche ;
+# les recettes sont listées au centre (hooks/liste_recettes.py).
+nav:
+  - index.md

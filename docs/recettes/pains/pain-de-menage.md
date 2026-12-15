@@ -1,5 +1,6 @@
 ---
 title: "Pain de ménage"
+section: "Machine à pain"
 pmwiki: "Pains.PainDeMénage"
 date_ajout: 2026-12-15
 ---

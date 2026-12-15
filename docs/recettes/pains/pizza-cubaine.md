@@ -1,5 +1,6 @@
 ---
 title: "Pizza cubaine"
+section: "Machine à pain"
 pmwiki: "Pains.PizzaCubaine"
 date_ajout: 2026-12-15
 ---

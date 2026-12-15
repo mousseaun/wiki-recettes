@@ -1,5 +1,6 @@
 ---
 title: "Pain pita"
+section: "Machine à pain"
 pmwiki: "Pains.PainPita"
 date_ajout: 2026-12-15
 ---

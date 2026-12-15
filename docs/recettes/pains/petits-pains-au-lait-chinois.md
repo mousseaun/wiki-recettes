@@ -1,5 +1,6 @@
 ---
 title: "Petits pains au lait chinois"
+section: "Machine à pain"
 pmwiki: "Pains.PetitsPainsAuLaitChinois"
 date_ajout: 2026-12-15
 ---

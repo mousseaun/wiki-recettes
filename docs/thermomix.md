@@ -1,6 +1,11 @@
+---
+hide:
+  - toc
+---
+
 # Thermomix
 
-Recettes adaptées au Thermomix. Elles restent classées dans leur catégorie habituelle ;
-il suffit d'ajouter l'étiquette `thermomix` dans l'en-tête de la recette.
+Recettes adaptées au Thermomix. Une fois testées, elles se retrouvent aussi dans
+leur catégorie habituelle : il suffit d'ajouter l'étiquette `thermomix` à la recette.
 
-<!-- material/tags { include: [thermomix] } -->
+<!-- liste-recettes tag=thermomix -->

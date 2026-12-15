@@ -1,8 +1,8 @@
 ---
-hide:
-  - toc
+sections:
+  - Machine à pain
 ---
 
 # Pains
 
-Les recettes de cette catégorie sont listées dans le menu de gauche.
+<!-- liste-recettes -->

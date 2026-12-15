@@ -1,7 +1,6 @@
 ---
 title: "Ragoût de fèves et de saucisses"
-tags:
-  - "plats cuisinés"
+section: "Plats cuisinés"
 pmwiki: "Plats.RagoûtDeFèvesEtDeSaucisses"
 date_ajout: 2026-12-15
 ---

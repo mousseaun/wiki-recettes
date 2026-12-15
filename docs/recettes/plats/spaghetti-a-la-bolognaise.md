@@ -1,7 +1,6 @@
 ---
 title: "Spaghetti à la bolognaise"
-tags:
-  - "plats cuisinés"
+section: "Plats cuisinés"
 pmwiki: "Plats.SpaghettiÀLaBolognaise"
 date_ajout: 2026-12-15
 ---

@@ -1,5 +1,6 @@
 ---
 title: "Pain au lait asiatique"
+section: "Machine à pain"
 pmwiki: "Pains.PainAuLaitAsiatique"
 date_ajout: 2026-12-15
 ---

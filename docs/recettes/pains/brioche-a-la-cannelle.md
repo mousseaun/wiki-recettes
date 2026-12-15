@@ -1,5 +1,6 @@
 ---
 title: "Brioche à la cannelle"
+section: "Machine à pain"
 pmwiki: "Pains.BriocheÀLaCannelle"
 date_ajout: 2026-12-15
 ---

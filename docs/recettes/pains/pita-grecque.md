@@ -1,5 +1,6 @@
 ---
 title: "Pita grecque"
+section: "Machine à pain"
 pmwiki: "Pains.PitaGrecque"
 date_ajout: 2026-12-15
 ---

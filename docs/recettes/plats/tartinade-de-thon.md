@@ -1,7 +1,6 @@
 ---
 title: "Tartinade de thon"
-tags:
-  - "sandwichs et autres"
+section: "Sandwichs et autres"
 pmwiki: "Plats.TartinadeDeThon"
 date_ajout: 2026-12-15
 ---

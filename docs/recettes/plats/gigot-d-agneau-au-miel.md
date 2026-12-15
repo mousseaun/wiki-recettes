@@ -1,7 +1,6 @@
 ---
 title: "Gigot d'agneau au miel"
-tags:
-  - "plats cuisinés"
+section: "Plats cuisinés"
 pmwiki: "Plats.GigotDagneauAuMiel"
 date_ajout: 2026-12-15
 ---

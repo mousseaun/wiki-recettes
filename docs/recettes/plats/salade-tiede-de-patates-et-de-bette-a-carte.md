@@ -1,7 +1,6 @@
 ---
 title: "Salade tiède de patates et de bette à carte"
-tags:
-  - "plats cuisinés"
+section: "Plats cuisinés"
 pmwiki: "Plats.SaladeTièdeDePatatesEtDeBetteÀCarte"
 date_ajout: 2026-12-15
 ---

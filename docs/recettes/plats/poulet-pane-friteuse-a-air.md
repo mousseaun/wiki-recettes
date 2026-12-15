@@ -1,7 +1,6 @@
 ---
 title: "Poulet pané - friteuse à air"
-tags:
-  - "plats cuisinés"
+section: "Plats cuisinés"
 pmwiki: "Plats.PouletPané-FriteuseÀAir"
 date_ajout: 2026-12-15
 ---

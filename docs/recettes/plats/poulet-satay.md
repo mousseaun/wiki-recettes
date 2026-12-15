@@ -1,7 +1,6 @@
 ---
 title: "Poulet satay"
-tags:
-  - "plats cuisinés"
+section: "Plats cuisinés"
 pmwiki: "Plats.PouletSatay"
 date_ajout: 2026-12-15
 ---

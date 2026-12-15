@@ -1,7 +1,6 @@
 ---
 title: "Congri"
-tags:
-  - "plats cuisinés"
+section: "Plats cuisinés"
 pmwiki: "Plats.Congri"
 date_ajout: 2026-12-15
 ---

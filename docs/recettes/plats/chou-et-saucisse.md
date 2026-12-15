@@ -1,7 +1,6 @@
 ---
 title: "Chou et saucisse"
-tags:
-  - "plats cuisinés"
+section: "Plats cuisinés"
 pmwiki: "Plats.ChouEtSaucisse"
 date_ajout: 2026-12-15
 ---

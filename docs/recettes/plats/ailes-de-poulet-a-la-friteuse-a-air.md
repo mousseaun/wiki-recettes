@@ -1,7 +1,6 @@
 ---
 title: "Ailes de poulet à la friteuse à air"
-tags:
-  - "plats cuisinés"
+section: "Plats cuisinés"
 pmwiki: "Plats.AilesDePouletÀLaFriteuseÀAir"
 date_ajout: 2026-12-15
 ---

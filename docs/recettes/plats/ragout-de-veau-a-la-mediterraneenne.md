@@ -1,7 +1,6 @@
 ---
 title: "Ragoût de veau à la méditerranéenne"
-tags:
-  - "plats à la mijoteuse"
+section: "Plats à la mijoteuse"
 pmwiki: "Plats.RagoûtDeVeauÀLaMéditerranéenne"
 date_ajout: 2026-12-15
 ---

@@ -1,7 +1,6 @@
 ---
 title: "Ragoût de boulettes et de pattes"
-tags:
-  - "plats cuisinés"
+section: "Plats cuisinés"
 pmwiki: "Plats.RagoûtDeBoulettesEtDePattes"
 date_ajout: 2026-12-15
 ---

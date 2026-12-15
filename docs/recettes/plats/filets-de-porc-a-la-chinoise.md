@@ -1,7 +1,6 @@
 ---
 title: "Filets de porc à la chinoise"
-tags:
-  - "plats cuisinés"
+section: "Plats cuisinés"
 pmwiki: "Plats.FiletsDePorcÀLaChinoise"
 date_ajout: 2026-12-15
 ---

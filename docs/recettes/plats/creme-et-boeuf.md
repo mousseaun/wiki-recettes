@@ -1,7 +1,6 @@
 ---
 title: "Crème et boeuf"
-tags:
-  - "sauces"
+section: "Sauces"
 pmwiki: "Plats.CrèmeEtBoeuf"
 date_ajout: 2026-12-15
 ---

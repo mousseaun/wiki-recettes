@@ -1,7 +1,6 @@
 ---
 title: "Boulettes de viande à la coréenne"
-tags:
-  - "plats cuisinés"
+section: "Plats cuisinés"
 pmwiki: "Plats.BoulettesDeViandeÀLaCoréenne"
 date_ajout: 2026-12-15
 ---

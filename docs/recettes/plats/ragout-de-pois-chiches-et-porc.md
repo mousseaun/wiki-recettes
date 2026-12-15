@@ -1,7 +1,6 @@
 ---
 title: "Ragoût de pois chiches et porc"
-tags:
-  - "plats cuisinés"
+section: "Plats cuisinés"
 pmwiki: "Plats.RagoûtDePoisChichesEtPorc"
 date_ajout: 2026-12-15
 ---

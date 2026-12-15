@@ -1,7 +1,6 @@
 ---
 title: "Sauce rosée au Boursin"
-tags:
-  - "plats cuisinés"
+section: "Plats cuisinés"
 pmwiki: "Plats.SauceRoséeAuBoursin"
 date_ajout: 2026-12-15
 ---

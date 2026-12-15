@@ -1,7 +1,6 @@
 ---
 title: "Pâté à la bière, au boeuf et aux champignons"
-tags:
-  - "plats cuisinés"
+section: "Plats cuisinés"
 pmwiki: "Plats.PâtéÀLaBièreAuBoeufEtAuxChampignons"
 date_ajout: 2026-12-15
 ---

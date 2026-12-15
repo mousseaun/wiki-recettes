@@ -1,7 +1,6 @@
 ---
 title: "Fèves au lard sans trempage"
-tags:
-  - "plats à la mijoteuse"
+section: "Plats à la mijoteuse"
 pmwiki: "Plats.FèvesAuLardSansTrempage"
 date_ajout: 2026-12-15
 ---

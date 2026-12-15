@@ -1,7 +1,6 @@
 ---
 title: "Ragoût de boulettes de maman"
-tags:
-  - "plats cuisinés"
+section: "Plats cuisinés"
 pmwiki: "Plats.RagoûtDeBoulettesDeMaman"
 date_ajout: 2026-12-15
 ---

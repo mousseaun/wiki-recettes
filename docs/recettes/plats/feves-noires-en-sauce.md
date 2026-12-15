@@ -1,7 +1,6 @@
 ---
 title: "Fèves noires en sauce"
-tags:
-  - "plats à la mijoteuse"
+section: "Plats à la mijoteuse"
 pmwiki: "Plats.FèvesNoiresEnSauce"
 date_ajout: 2026-12-15
 ---

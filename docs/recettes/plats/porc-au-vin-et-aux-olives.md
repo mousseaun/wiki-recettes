@@ -1,7 +1,6 @@
 ---
 title: "Porc au vin et aux olives"
-tags:
-  - "plats cuisinés"
+section: "Plats cuisinés"
 pmwiki: "Plats.PorcAuVinEtAuxOlives"
 date_ajout: 2026-12-15
 ---

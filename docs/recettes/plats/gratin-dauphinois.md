@@ -1,7 +1,6 @@
 ---
 title: "Gratin dauphinois"
-tags:
-  - "accompagnements"
+section: "Accompagnements"
 pmwiki: "Plats.GratinDauphinois"
 date_ajout: 2026-12-15
 ---

@@ -1,7 +1,6 @@
 ---
 title: "Poulet de Cornouailles à la brique"
-tags:
-  - "plats cuisinés"
+section: "Plats cuisinés"
 pmwiki: "Plats.PouletDeCornouaillesÀLaBrique"
 date_ajout: 2026-12-15
 ---

@@ -1,7 +1,6 @@
 ---
 title: "Guibanitza"
-tags:
-  - "plats végétariens"
+section: "Plats végétariens"
 pmwiki: "Plats.Guibanitza"
 date_ajout: 2026-12-15
 ---
