@@ -32,7 +32,7 @@ QUANTITE = re.compile(
 UNITES = sorted(
     """
     c. à soupe|c. à table|c. à thé|c. à café|c.à.soupe|c.à.thé|c.à soupe|c.à thé|c.à.s.|c.à.t.|
-    c. a soupe|c. a thé|c à soupe|c à thé|c à table|c à tab.|c. à tab.|càs|càt|c.a.s.|c.a.t.|g.|c.s.|c.t.|cuillères à soupe|cuillère à soupe|cuillères à thé|cuillère à thé|
+    c. a soupe|c. a thé|c à soupe|c à thé|c. thé|c. soupe|c thé|c soupe|c à table|c à tab.|c. à tab.|càs|càt|c.a.s.|c.a.t.|g.|c.s.|c.t.|cuillères à soupe|cuillère à soupe|cuillères à thé|cuillère à thé|
     cuil. à soupe|cuil. à thé|tasses|tasse|t.|t|ml|mL|l|L|cl|dl|kg|g|mg|lb|lbs|livres|livre|oz|
     onces|once|pincées|pincée|gousses|gousse|grosses boîtes|grosse boîte|petites boîtes|
     petite boîte|boîtes|boîte|conserves|conserve|feuilles|feuille|tranches|tranche|branches|
