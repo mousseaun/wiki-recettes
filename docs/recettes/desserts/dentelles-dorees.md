@@ -6,6 +6,10 @@ date_ajout: 2026-12-15
 
 # Dentelles dorées
 
+## Ingrédients
+
+<div class="ingredients" markdown>
+
 35 pièces environ
 
 - 100 g beurre non salé à température ambiante
@@ -16,6 +20,8 @@ date_ajout: 2026-12-15
 - 30 ml lait
 - 100 g. gruau à cuisson rapide, ou «Une minute» de Quaker)
 - 1 pincée sel
+
+</div>
 
 ## Préparation
 

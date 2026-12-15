@@ -8,6 +8,10 @@ date_ajout: 2026-12-15
 
 # Pain de viande Wellington farci à l'oeuf
 
+## Ingrédients
+
+<div class="ingredients" markdown>
+
 Attach:wellington.jpg
 
 - 500 g boeuf haché
@@ -21,6 +25,8 @@ Attach:wellington.jpg
 - 500 g pâte feuilletée
 - 45 ml extrait de levure (Marmite) ou moutarde
 - 1 oeuf frais battu
+
+</div>
 
 ## Préparation
 

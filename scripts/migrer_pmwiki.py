@@ -305,9 +305,15 @@ def vers_markdown(entree: Entree, wikitext: Tag, page_url: str) -> tuple[str, li
     # Le titre de la recette est déjà en H1 : retirer un premier titre identique.
     if blocs and blocs[0][0].lstrip("# ").lower() == entree.titre.lower():
         blocs = blocs[1:]
-    # Les pages commencent souvent par la table d'ingrédients, sans titre.
-    if blocs and not blocs[0][0].startswith("#") and blocs[0][0].startswith("- "):
+    # Les pages commencent souvent par les ingrédients (table ou sous-listes « Gâteau »,
+    # « Crémage »…), sans titre : ajouter « Ingrédients » devant.
+    premier_titre = next((i for i, b in enumerate(blocs) if b[0].startswith("#")), len(blocs))
+    a_un_titre_ingr = any(re.match(r"#+ ingr[ée]dients?", b[0], re.I) for b in blocs)
+    if (not a_un_titre_ingr and premier_titre > 0
+            and any(b[0].startswith("- ") for b in blocs[:premier_titre])):
         blocs.insert(0, ["## Ingrédients"])
+        if premier_titre + 1 < len(blocs):  # « ### Préparation » -> « ## Préparation »
+            blocs[premier_titre + 1][0] = "## " + blocs[premier_titre + 1][0].lstrip("# ")
 
     # Entourer les listes d'ingrédients (entre « Ingrédients » et le titre suivant).
     corps: list[str] = []

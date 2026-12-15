@@ -6,6 +6,10 @@ date_ajout: 2026-12-15
 
 # Gâteau aux carottes
 
+## Ingrédients
+
+<div class="ingredients" markdown>
+
 *Gâteau*
 
 - 1 1/2 livres carottes râpées
@@ -26,7 +30,9 @@ date_ajout: 2026-12-15
 - 1 c.à.thé essence de vanille
 - 2 tasses sucre en poudre
 
-### Préparation
+</div>
+
+## Préparation
 
 1. Préchauffer le four à 350 F
 2. Beurrer 3 moules de 9 pouces ou un grand plat de 9x13 pouces.

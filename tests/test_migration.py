@@ -70,3 +70,12 @@ def test_lien_brut_affiche_le_domaine():
     c = mig.Convertisseur(URL, [], "x")
     a = BeautifulSoup('<a href="https://www.ricardo.com/a?b=1">https://www.ricardo.com/a?b=1</a>', "html.parser").a
     assert c.en_ligne(a) == "[ricardo.com](https://www.ricardo.com/a?b=1)"
+
+
+def test_ingredients_sans_titre_avec_sous_listes():
+    page = """<div id="wikitext"><p><em>Gâteau</em></p><ul><li>2 tasses sucre</li></ul>
+    <p><em>Crémage</em></p><ul><li>250 g fromage</li></ul><h3>Préparation</h3><ol><li>Cuire.</li></ol></div>"""
+    e = mig.Entree("Main.G", "Gâteau test", "desserts")
+    md, _ = mig.vers_markdown(e, BeautifulSoup(page, "html.parser").select_one("#wikitext"), URL)
+    assert '## Ingrédients\n\n<div class="ingredients" markdown>\n\n*Gâteau*\n\n- 2 tasses sucre' in md
+    assert "</div>\n\n## Préparation\n\n1. Cuire." in md
