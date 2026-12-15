@@ -57,3 +57,43 @@
 .md-typeset .liste-recettes ul { list-style: none; margin-left: 0; }
 .md-typeset .liste-recettes li { margin: 0 0 .25em 0; }
 .md-typeset .liste-recettes h2 { margin-top: 1.2em; }
+
+/* Menu de gauche toujours visible (Material le replie en tiroir sous 76.25em).
+   Sous 45em (téléphones), on garde le tiroir et le bouton menu. */
+@media screen and (min-width: 45em) and (max-width: 76.2344em) {
+  .md-header__button[for="__drawer"] { display: none; }
+  .md-main__inner { display: flex; }
+  .md-sidebar--primary {
+    position: sticky;
+    top: 2.4rem;
+    left: auto;
+    z-index: auto;
+    width: 11rem;
+    height: calc(100vh - 2.4rem);
+    flex-shrink: 0;
+    align-self: flex-start;
+    transform: none;
+    background: transparent;
+    box-shadow: none;
+  }
+  .md-sidebar--primary .md-sidebar__scrollwrap {
+    position: static;
+    height: 100%;
+    width: auto;
+    background: transparent;
+    overflow-y: auto;
+  }
+  .md-sidebar--primary .md-nav--primary > .md-nav__title { display: none; }
+  .md-sidebar--primary .md-nav--primary .md-nav__list { padding: 0 .6rem; }
+  .md-sidebar--primary .md-nav__link { color: var(--md-default-fg-color); }
+  .md-sidebar--primary .md-nav__link--active { color: var(--md-typeset-a-color); }
+  .md-sidebar--primary .md-nav__source { display: none; }
+  .md-content { min-width: 0; }
+  [data-md-toggle="drawer"]:checked ~ .md-overlay { display: none; }
+  /* Pas de sous-panneaux coulissants : les catégories n'ont pas de sous-menu. */
+  .md-sidebar--primary .md-nav--primary .md-nav__item > .md-nav { display: none; }
+  .md-sidebar--primary .md-nav__icon { display: none; }
+  .md-sidebar--primary .md-nav__item { padding: 0; }
+  .md-sidebar--primary .md-nav__link { margin-top: .5em; padding: 0; }
+  .md-sidebar--primary .md-nav--primary .md-nav__item { border-top: none; }
+}
