@@ -41,6 +41,7 @@ plugins:
   - awesome-nav
 
 hooks:
+  - hooks/ingredients.py      # listes d'ingrédients -> tableau zébré à 3 colonnes
   - hooks/liste_recettes.py   # listes de recettes des pages de catégories
   - hooks/cache.py            # ?v=empreinte sur CSS/JS (cache des navigateurs)
 

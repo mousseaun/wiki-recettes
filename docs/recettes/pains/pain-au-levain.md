@@ -9,15 +9,11 @@ date_ajout: 2026-12-15
 
 ## Ingrédients
 
-<div class="ingredients" markdown>
-
 - 1,5 c. à thé sel
 - 400 g farine à pain
 - 150 g levain nourri et levé
 - 15 ml huile
 - 280 g eau
-
-</div>
 
 ## Préparation
 

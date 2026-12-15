@@ -8,16 +8,12 @@ date_ajout: 2026-12-15
 
 ## Ingrédients
 
-<div class="ingredients" markdown>
-
 - 3 poireaux moyens
 - 2 c.à.s. huile d'olive
 - 4 poivrons jaunes en morceau
 - 4 branches d'estragon
 - 2 t. bouillon de poulet
 - sel et poivre
-
-</div>
 
 ## Préparation
 

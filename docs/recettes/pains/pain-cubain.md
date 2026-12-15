@@ -8,16 +8,12 @@ date_ajout: 2026-12-15
 
 ## Ingrédients
 
-<div class="ingredients" markdown>
-
 - 500 g farine
 - 55 g graisse de porc
 - 270 ml eau tiède (30-32 degrés C˚)
 - 1 c. à soupe levure sèche
 - 1 c. à soupe sucre
 - 12 g sel
-
-</div>
 
 ## Préparation
 

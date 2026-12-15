@@ -47,11 +47,30 @@
   border-radius: .2rem;
 }
 
-/* Ingrédients en bandes alternées, comme la table « zebra » d'origine */
-.md-typeset .ingredients ul { list-style: none; margin-left: 0 !important; padding: 0; }
-.md-typeset .ingredients li { margin: 0 !important; padding: .25rem .6rem; }
-.md-typeset .ingredients li:nth-child(odd) { background: var(--md-default-fg-color--lightest); }
-.md-typeset .ingredients p { margin: .8em 0 .3em; font-weight: bold; }
+/* Ingrédients : tableau zébré à 3 colonnes (quantité | unité | ingrédient), comme la
+   table « zebra » d'origine. Le tableau est produit par hooks/ingredients.py. */
+.md-typeset .ingredients table:not([class]) {
+  display: table;
+  width: 100%;
+  margin: .3em 0 1em;
+  border: none;
+  border-radius: 0;
+  box-shadow: none;
+  font-size: .8rem;
+}
+.md-typeset .ingredients .md-typeset__scrollwrap { margin: 0; }
+.md-typeset .ingredients .md-typeset__table { display: block; width: 100%; padding: 0; }
+.md-typeset .ingredients table:not([class]) { table-layout: fixed; }
+.md-typeset .ingredients table:not([class]) thead { display: none; }
+.md-typeset .ingredients table:not([class]) td {
+  padding: .3rem .6rem;
+  border: none;
+  vertical-align: top;
+}
+.md-typeset .ingredients table:not([class]) td:nth-child(1) { width: 4.5em; text-align: right; white-space: nowrap; }
+.md-typeset .ingredients table:not([class]) td:nth-child(2) { width: 8em; color: var(--md-default-fg-color--light); }
+.md-typeset .ingredients table:not([class]) tbody tr:nth-child(odd) { background: var(--md-default-fg-color--lightest); }
+.md-typeset .ingredients table:not([class]) tbody tr:hover { box-shadow: none; }
 
 /* Listes de recettes des pages de catégories, sobres comme sur le PmWiki */
 .md-typeset .liste-recettes ul { list-style: none; margin-left: 0; }

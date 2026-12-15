@@ -8,16 +8,12 @@ date_ajout: 2026-12-15
 
 ## Ingrédients
 
-<div class="ingredients" markdown>
-
 - 355 g farine
 - 1/4 c.à.thé levure
 - 3/4 c.à.thé sel
 - 150 ml lait
 - 110 ml eau
 - 15 g beurre
-
-</div>
 
 ## Quantité
 

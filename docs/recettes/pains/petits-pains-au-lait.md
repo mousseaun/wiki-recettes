@@ -8,8 +8,6 @@ date_ajout: 2026-12-15
 
 ## Ingrédients
 
-<div class="ingredients" markdown>
-
 - 2 c.à.s. levure instantanée rapide
 - 1/4 tasse eau tiède
 - 1 tasse lait chauffé
@@ -18,8 +16,6 @@ date_ajout: 2026-12-15
 - 3 1/2 tasses farine
 - 1/8 tasse sucre
 - 1/4 tasse beurre
-
-</div>
 
 ## Préparation
 

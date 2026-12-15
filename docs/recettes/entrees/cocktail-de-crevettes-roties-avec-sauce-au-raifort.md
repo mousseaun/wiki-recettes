@@ -8,8 +8,6 @@ date_ajout: 2026-12-15
 
 ## Ingrédients
 
-<div class="ingredients" markdown>
-
 - 1/2 chou pommé, émincé au couteau, au robot ou à la mandoline
 - 2 carottes râpées
 - 60 ml mayonnaise
@@ -21,8 +19,6 @@ date_ajout: 2026-12-15
 - 1 pointe raifort préparé (facultatif)
 - sel de céleri
 - Sel, poivre
-
-</div>
 
 ## Préparation
 

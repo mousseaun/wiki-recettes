@@ -315,22 +315,10 @@ def vers_markdown(entree: Entree, wikitext: Tag, page_url: str) -> tuple[str, li
         if premier_titre + 1 < len(blocs):  # « ### Préparation » -> « ## Préparation »
             blocs[premier_titre + 1][0] = "## " + blocs[premier_titre + 1][0].lstrip("# ")
 
-    # Entourer les listes d'ingrédients (entre « Ingrédients » et le titre suivant).
+    # Les listes d'ingrédients sont mises en tableau à l'affichage (hooks/ingredients.py).
     corps: list[str] = []
-    dans_ingredients = False
     for b in blocs:
-        if b[0].startswith("#"):
-            if dans_ingredients:
-                corps += ["</div>", ""]
-                dans_ingredients = False
-            corps += [b[0], ""]
-            if re.match(r"#+ ingr[ée]dients?", b[0], re.I):
-                corps += ['<div class="ingredients" markdown>', ""]
-                dans_ingredients = True
-            continue
         corps += b + [""]
-    if dans_ingredients:
-        corps += ["</div>", ""]
 
     photo = images[0][1] if images else None
     fm = ["---", f"title: {yaml_chaine(entree.titre)}"]

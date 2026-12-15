@@ -8,8 +8,6 @@ date_ajout: 2026-12-15
 
 ## Ingrédients
 
-<div class="ingredients" markdown>
-
 - 8 g levure sèche
 - 500 g farine à pain
 - 35 g cassonade
@@ -19,8 +17,6 @@ date_ajout: 2026-12-15
 - 2 oeufs
 - 250 ml lait
 - 160 g sucre perlé ou sucre granulé
-
-</div>
 
 ## Préparation
 

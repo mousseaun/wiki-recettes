@@ -9,15 +9,11 @@ date_ajout: 2026-12-15
 
 ## Ingrédients
 
-<div class="ingredients" markdown>
-
 - sel
 - 45 ml beurre
 - 1 kg saucisses douces (italiennes ou autres)
 - 2 kg Chou de Savoie ou autre, évidé et déchiqueté en gros morceaux
 - sel et poivre
-
-</div>
 
 ## Préparation
 

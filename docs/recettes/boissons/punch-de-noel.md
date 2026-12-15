@@ -8,8 +8,6 @@ date_ajout: 2026-12-15
 
 ## Ingrédients
 
-<div class="ingredients" markdown>
-
 - 1 sac glace
 - 5 t. jus de canneberge
 - 1,5 l vin sec pétillant
@@ -23,4 +21,3 @@ date_ajout: 2026-12-15
 
 Source: [wellplated.com](https://www.wellplated.com/christmas-punch/)
 
-</div>

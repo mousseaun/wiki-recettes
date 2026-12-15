@@ -9,8 +9,6 @@ date_ajout: 2026-12-15
 
 ## Ingrédients
 
-<div class="ingredients" markdown>
-
 - 3 livres Porc haché
 - 2 oignons moyens, hachés
 - 2 c à thé de clou de girofle
@@ -30,8 +28,6 @@ trois côtés (on peut les congeler à cette étape) - on peut aussi faire ça a
 5. Saler et poivrer
 6. Faire mijoter à découvert pendant une heure (y goûter après 30 minutes  
 et assaisonner au goût)
-
-</div>
 
 ### Commentaire
 

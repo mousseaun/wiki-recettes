@@ -8,8 +8,6 @@ date_ajout: 2026-12-15
 
 ## Ingrédients
 
-<div class="ingredients" markdown>
-
 - 4 avocats mûrs
 - 4 tomates, épépinées et hâchées ( ou coupées en dés)
 - 4t petites crevettes à salade, cuites (environ 1lb/500g)
@@ -19,8 +17,6 @@ date_ajout: 2026-12-15
 - jus de citron (facultatif)
 - feuilles de laitue (facultatif)
 - feuilles de menthe
-
-</div>
 
 ## Vinaigrette française aux tomates
 

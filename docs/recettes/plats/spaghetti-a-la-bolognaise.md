@@ -9,8 +9,6 @@ date_ajout: 2026-12-15
 
 ## Ingrédients
 
-<div class="ingredients" markdown>
-
 - 6 c.à.t. beurre
 - 6 c.à.t. huile d'olive
 - 2 oignons moyens, émincés
@@ -25,8 +23,6 @@ date_ajout: 2026-12-15
 - 2 petites boîtes de pâte de tomate
 - 500 ml bouillon de volaille
 - 100 ml crème à 15 %
-
-</div>
 
 ### Préparation
 

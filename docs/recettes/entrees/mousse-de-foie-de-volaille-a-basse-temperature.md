@@ -8,8 +8,6 @@ date_ajout: 2026-12-15
 
 ## Ingrédients
 
-<div class="ingredients" markdown>
-
 - 100 g bacon
 - 200 g oignon
 - 50 g échalote française
@@ -24,8 +22,6 @@ date_ajout: 2026-12-15
 - 200 g beurre fondu
 
 Note: Si on ne veut pas d’alcool, remplacer le porto, le madère et le calvados par 150 g de fond de volaille, de fond de veau ou de bouillon de poulet
-
-</div>
 
 ## Préparation
 

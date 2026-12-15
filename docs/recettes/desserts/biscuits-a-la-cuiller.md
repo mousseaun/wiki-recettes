@@ -8,16 +8,12 @@ date_ajout: 2026-12-15
 
 ## Ingrédients
 
-<div class="ingredients" markdown>
-
 - 5 jaunes d'oeufs
 - 125 g sucre
 - 125 g farine
 - 100 g sucre glace
 - 250 ml blancs d'oeufs (soit environ 5 blancs d'oeufs)
 - 25 g sucre
-
-</div>
 
 ### Préparation
 

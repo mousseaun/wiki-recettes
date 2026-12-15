@@ -8,8 +8,6 @@ date_ajout: 2026-12-15
 
 ## Ingrédients
 
-<div class="ingredients" markdown>
-
 *Gâteau*
 
 - 1 1/2 livres carottes râpées
@@ -29,8 +27,6 @@ date_ajout: 2026-12-15
 - 1/4 livre beurre
 - 1 c.à.thé essence de vanille
 - 2 tasses sucre en poudre
-
-</div>
 
 ## Préparation
 

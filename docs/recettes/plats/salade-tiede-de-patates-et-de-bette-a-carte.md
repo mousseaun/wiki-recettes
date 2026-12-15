@@ -9,16 +9,12 @@ date_ajout: 2026-12-15
 
 ## Ingrédients
 
-<div class="ingredients" markdown>
-
 - 680 g pommes de terre miniatures à chair jaune
 - 10 ml huile d’olive
 - 1 oignon haché
 - 2 gousses d'ail hachées finement
 - 250 g saucisse cuite ou jambon, en dés
 - 2 l bettes à carde ou épinards, les feuilles et les tiges comprises, coupée
-
-</div>
 
 ## Vinaigrette
 

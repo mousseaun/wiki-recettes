@@ -8,8 +8,6 @@ date_ajout: 2026-12-15
 
 ## Ingrédients
 
-<div class="ingredients" markdown>
-
 - 8 g levure active
 - 600 g farine à pain
 - 50 g sucre
@@ -19,8 +17,6 @@ date_ajout: 2026-12-15
 - 80 ml eau
 - 75 g beurre
 - 1 oeuf calibre gros
-
-</div>
 
 ## Garniture
 

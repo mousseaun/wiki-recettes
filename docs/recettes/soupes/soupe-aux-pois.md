@@ -20,8 +20,6 @@ Soupe d'hiver classique, épaisse et fumée, à base de pois jaunes entiers.
 
 ## Ingrédients
 
-<div class="ingredients" markdown>
-
 - 450 g (1 lb) de pois jaunes entiers secs
 - 1 jarret de porc fumé (ou 250 g de lard salé)
 - 1 gros oignon, haché
@@ -31,8 +29,6 @@ Soupe d'hiver classique, épaisse et fumée, à base de pois jaunes entiers.
 - 1 c. à thé de sarriette séchée
 - 3 L d'eau
 - Sel et poivre
-
-</div>
 
 ## Préparation
 

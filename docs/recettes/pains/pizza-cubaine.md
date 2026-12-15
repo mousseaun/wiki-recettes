@@ -9,8 +9,6 @@ date_ajout: 2026-12-15
 
 ## Ingrédients
 
-<div class="ingredients" markdown>
-
 - 5 g levure sèche (2 1/4 c. à thé)
 - 300 g farine à pain
 - 175 g eau
@@ -18,8 +16,6 @@ date_ajout: 2026-12-15
 - 6 g sel
 
 Pout 2 pizzas
-
-</div>
 
 ## Préparation
 

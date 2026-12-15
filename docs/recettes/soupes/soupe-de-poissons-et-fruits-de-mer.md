@@ -10,8 +10,6 @@ date_ajout: 2026-12-15
 
 ## Ingrédients
 
-<div class="ingredients" markdown>
-
 - 2 oignons hachés
 - 30 ml huile d'olive
 - 400 ml vin blanc
@@ -23,8 +21,6 @@ date_ajout: 2026-12-15
 - 350 g fruits de mer divers
 - 1 c.à.thé cumin
 - sel
-
-</div>
 
 ### Préparation
 

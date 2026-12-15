@@ -9,8 +9,6 @@ date_ajout: 2026-12-15
 
 ## Ingrédients
 
-<div class="ingredients" markdown>
-
 - 15 ml beurre
 - 15 ml huile d'olive
 - 2 gousses ail émincé
@@ -22,8 +20,6 @@ date_ajout: 2026-12-15
 - 4 oignons verts émincés très finement
 - sel et poivre au goût
 - 400 g linguines
-
-</div>
 
 ### Préparation
 

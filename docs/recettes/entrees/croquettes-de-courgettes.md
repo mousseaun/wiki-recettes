@@ -8,8 +8,6 @@ date_ajout: 2026-12-15
 
 ## Ingrédients
 
-<div class="ingredients" markdown>
-
 - 3 courgettes moyennes vertes ou jaunes râpées
 - 2.5 ml sel
 - 60 ml menthe fraîche ciselée
@@ -23,8 +21,6 @@ date_ajout: 2026-12-15
 - Yogourt nature
 - Sel et poivre du moulin
 - Quartiers de lime ou de citron
-
-</div>
 
 ## Préparation
 

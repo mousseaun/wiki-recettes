@@ -9,8 +9,6 @@ date_ajout: 2026-12-15
 
 ## Ingrédients
 
-<div class="ingredients" markdown>
-
 - 1 kg petits haricots blancs secs
 - 1 oignon haché
 - 156 ml pâte de tomate
@@ -21,8 +19,6 @@ date_ajout: 2026-12-15
 - 2 l eau
 - 1 c.à.thé sel
 - poivre
-
-</div>
 
 ## Jehanne Benoit
 

@@ -8,13 +8,9 @@ date_ajout: 2026-12-15
 
 ## Ingrédients
 
-<div class="ingredients" markdown>
-
 - 1/2 tasse jus de citron
 - 1/4 tasse sirop d'érable
 - 4 tasses eau
-
-</div>
 
 ### Pour un verre
 

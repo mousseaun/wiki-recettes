@@ -8,8 +8,6 @@ date_ajout: 2026-12-15
 
 ## Ingrédients
 
-<div class="ingredients" markdown>
-
 - 20 oz fèves mexicaines préparées (refried beans)
 - 1 t crème sûre
 - 1/2 t mayonnaise
@@ -20,8 +18,6 @@ date_ajout: 2026-12-15
 - 5 échalotes tranchées
 - 2 1/4 oz olives noires tranchées
 - 1 fromage râpé
-
-</div>
 
 ### Préparation
 

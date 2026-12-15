@@ -9,8 +9,6 @@ date_ajout: 2026-12-15
 
 ## Ingrédients
 
-<div class="ingredients" markdown>
-
 - 700 g poulet en morceaux
 - 45 ml beurre
 - 2 oignons hachés
@@ -24,8 +22,6 @@ date_ajout: 2026-12-15
 - 125 ml bouillon de poulet
 - 250 ml crème sûre ou yoghourt
 - sel et poivre
-
-</div>
 
 ## Préparation (à la mijoteuse)
 

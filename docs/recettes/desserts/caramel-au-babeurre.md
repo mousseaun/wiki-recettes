@@ -8,16 +8,12 @@ date_ajout: 2026-12-15
 
 ## Ingrédients
 
-<div class="ingredients" markdown>
-
 - 3/4 tasse babeurre
 - 300 gr sucre
 - 120 gr beurre
 - 2 c.à.s sirop de maïs
 - 1 c.à.thé bicarbonate de soude
 - 2 c.à.thé vanille
-
-</div>
 
 ## Préparation
 

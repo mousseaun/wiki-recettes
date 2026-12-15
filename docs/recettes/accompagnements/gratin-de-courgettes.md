@@ -8,8 +8,6 @@ date_ajout: 2026-12-15
 
 ## Ingrédients
 
-<div class="ingredients" markdown>
-
 - 30 ml beurre
 - 15 ml huile d’olive
 - 1 kg courgettes jaunes (ou verte), tranchées à la mandoline
@@ -21,8 +19,6 @@ date_ajout: 2026-12-15
 - 2 gros oeufs
 - 170 ml parmesan rapé
 - 12 biscuits Ritz, écrasés
-
-</div>
 
 ## Préparation
 

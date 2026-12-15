@@ -8,8 +8,6 @@ date_ajout: 2026-12-15
 
 ## Ingrédients
 
-<div class="ingredients" markdown>
-
 - 1x 1,5x
 - 250 ml lait 375
 - 1/2 c à thé sel 1
@@ -19,8 +17,6 @@ date_ajout: 2026-12-15
 - 1 c à thé sel 1
 - 1 oeuf(s) 2
 - 3 1/2 t farine (450 g) 700 g
-
-</div>
 
 ### Glaçage au miel
 

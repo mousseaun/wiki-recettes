@@ -9,8 +9,6 @@ date_ajout: 2026-12-15
 
 ## Ingrédients
 
-<div class="ingredients" markdown>
-
 - 30 ml huile d'olive
 - 500 g saucisse douce ou forte, au goût
 - 200 g porc fumé
@@ -27,8 +25,6 @@ date_ajout: 2026-12-15
 - 1 feuille de laurier
 - 10 ml vinaigre balsamique
 - poivre
-
-</div>
 
 ## Préparation
 

@@ -8,16 +8,12 @@ date_ajout: 2026-12-15
 
 ## Ingrédients
 
-<div class="ingredients" markdown>
-
 - 1 gros oignon rouge pelé
 - 180 ml vinaigre de vin blanc ou vinaigre de cidre (3/4 tasse)
 - 180 ml eau (3/4 tasse)
 - 60 ml miel (1/4 tasse) ou 80 ml (1/3 tasse) de sucre
 - 7,5 ml sel (1 1/2 c. à thé)
 - Feuilles de laurier ou graines de coriandre (facultatif)
-
-</div>
 
 ## Préparation
 

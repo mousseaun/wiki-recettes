@@ -8,16 +8,12 @@ date_ajout: 2026-12-15
 
 ## Ingrédients
 
-<div class="ingredients" markdown>
-
 - 12 poivrons rouges hachés
 - 375 ml vinaigre de cidre
 - 15 ml gros sel
 - 125 ml eau
 - 1 citron non pelé en quartiers
 - 750 ml sucre
-
-</div>
 
 ### Préparation
 

@@ -8,13 +8,9 @@ date_ajout: 2026-12-15
 
 ## Ingrédients
 
-<div class="ingredients" markdown>
-
 - 4 oeufs (200 g)
 - 120 gr sucre
 - 120 gr farine
-
-</div>
 
 ## Préparation
 

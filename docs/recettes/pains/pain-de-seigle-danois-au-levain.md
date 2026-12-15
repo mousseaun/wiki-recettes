@@ -8,10 +8,6 @@ date_ajout: 2026-12-15
 
 ## Ingrédients pour la nuit d'avant
 
-<div class="ingredients" markdown>
-
-</div>
-
 ### Pour le levain
 
 - 300 g farine de seige noir
@@ -29,8 +25,6 @@ date_ajout: 2026-12-15
 
 ### Ingrédients pour la journée de la pâtisserie
 
-<div class="ingredients" markdown>
-
 - Tout le levain
 - Mélange de trempage
 - 200 g farine de seige noir
@@ -38,8 +32,6 @@ date_ajout: 2026-12-15
 - 180 g eau
 - 18 g sel
 - 30 g mélasse
-
-</div>
 
 ## Instructions
 

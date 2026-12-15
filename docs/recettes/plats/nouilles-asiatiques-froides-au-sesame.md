@@ -9,8 +9,6 @@ date_ajout: 2026-12-15
 
 ## Ingrédients
 
-<div class="ingredients" markdown>
-
 - 400 g nouilles chinoises aux oeufs (fraîches, de préférence)
 - 50 ml sauce soya
 - 30 ml huile de sésame
@@ -22,8 +20,6 @@ date_ajout: 2026-12-15
 - 10 ml ail haché
 - 10 ml pâte de piment (au goût)
 - 60 ml arachides grillées hachées
-
-</div>
 
 ## Préparation
 

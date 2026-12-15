@@ -8,8 +8,6 @@ date_ajout: 2026-12-15
 
 ## Ingrédients
 
-<div class="ingredients" markdown>
-
 - 1 grosse boîte haricots noirs (ou deux petites)
 - 2 tasses bouillon de poulet
 - 3 tomates épépinées
@@ -23,8 +21,6 @@ date_ajout: 2026-12-15
 - 3 c. à soupe persil ciselé
 - Fromage râpé
 - Lanières frites de tortilla de maïs ou de blé
-
-</div>
 
 ## Préparation
 

@@ -9,8 +9,6 @@ date_ajout: 2026-12-15
 
 ## Ingrédients
 
-<div class="ingredients" markdown>
-
 - 15 ml levure instantanée
 - 570 g farine tout usage
 - 75 g sucre
@@ -20,8 +18,6 @@ date_ajout: 2026-12-15
 - 1 gros œuf (50 g)
 
 Pour 16 petits pains dans deux moules de 9 pouces ou 2 pain dans un moule à pain standard.
-
-</div>
 
 ## Préparation
 

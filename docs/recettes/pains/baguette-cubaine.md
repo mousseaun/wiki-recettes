@@ -8,16 +8,12 @@ date_ajout: 2026-12-15
 
 ## Ingrédients
 
-<div class="ingredients" markdown>
-
 - 470 g farine
 - 55 g saindoux
 - 300 ml eau
 - 2.5 c. thé levure sèche
 - 2. c. thé sucre
 - 10 g sel
-
-</div>
 
 ## Préparation
 

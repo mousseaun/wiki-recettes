@@ -9,14 +9,10 @@ date_ajout: 2026-12-15
 
 ## Ingrédients
 
-<div class="ingredients" markdown>
-
 - 250 g yogourt nature
 - 1/2 livre beurre ramolli
 - 560 g farine
 - 2 c à thé sel de mer
-
-</div>
 
 ## Préparation
 

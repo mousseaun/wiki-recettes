@@ -8,8 +8,6 @@ date_ajout: 2026-12-15
 
 ## Ingrédients
 
-<div class="ingredients" markdown>
-
 - 3 tasses courge musquée, pelée et coupée en cubes
 - 30 ml huile végétale
 - 2 gousses ail
@@ -19,8 +17,6 @@ date_ajout: 2026-12-15
 - 65 ml sirop d'érable
 - ou
 - 5 ml cumin moulu
-
-</div>
 
 ## Préparation
 

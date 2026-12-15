@@ -8,8 +8,6 @@ date_ajout: 2026-12-15
 
 ## Ingrédients
 
-<div class="ingredients" markdown>
-
 - 125 g farine
 - 1/2 c.à.t. poudre à pâte
 - 1/4 c.à.t. sel
@@ -19,8 +17,6 @@ date_ajout: 2026-12-15
 - 1 c.à.s. huile
 - 2 c.à.s. confiture
 - 2 c.à.s. beurre de pinottes
-
-</div>
 
 ### Préparation
 

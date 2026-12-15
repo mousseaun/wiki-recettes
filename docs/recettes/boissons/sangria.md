@@ -8,8 +8,6 @@ date_ajout: 2026-12-15
 
 ## Ingrédients
 
-<div class="ingredients" markdown>
-
 - 750 ml vin rouge. 1 l
 - 250 ml jus d'ananas 320 ml
 - 250 ml jus d’orange 320 ml
@@ -22,4 +20,3 @@ date_ajout: 2026-12-15
 2. Mettre de la glace dans les verres et quelques morceaux de fruits.
 3. Servir.
 
-</div>

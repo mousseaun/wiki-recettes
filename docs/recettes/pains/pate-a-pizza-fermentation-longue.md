@@ -8,16 +8,12 @@ date_ajout: 2026-12-15
 
 ## Ingrédients
 
-<div class="ingredients" markdown>
-
 - 0,4 g levure sèche
 - 500 g farine à pain
 - 11 g sel fin
 - 5 g sucre
 - 335 g eau
 - 5 g huile d’olive
-
-</div>
 
 ## Préparation (machine à pain)
 

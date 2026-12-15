@@ -8,8 +8,6 @@ date_ajout: 2026-12-15
 
 ## Ingrédients
 
-<div class="ingredients" markdown>
-
 - 580 g crème 35 % (600 ml)
 - 300 g lait (300 ml)
 - 4 jaunes d’oeuf
@@ -17,8 +15,6 @@ date_ajout: 2026-12-15
 - 2 c.à.thé extrait de vanille
 - 400 g fraises
 - 10-25 ml jus de citron
-
-</div>
 
 ## Préparation
 

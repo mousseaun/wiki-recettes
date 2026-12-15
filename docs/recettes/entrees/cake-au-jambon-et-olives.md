@@ -8,8 +8,6 @@ date_ajout: 2026-12-15
 
 ## Ingrédients
 
-<div class="ingredients" markdown>
-
 - 200 g jambon
 - 150 g farine
 - 60 g olives noires dénoyautées
@@ -20,8 +18,6 @@ date_ajout: 2026-12-15
 - 1 dl lait
 
 - sel et poivre
-
-</div>
 
 ## Instructions
 

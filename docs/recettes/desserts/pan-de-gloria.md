@@ -10,8 +10,6 @@ date_ajout: 2026-12-15
 
 ## Ingrédients
 
-<div class="ingredients" markdown>
-
 - 60 g eau
 - 1/4 c.à.thé sucre
 - 10 g levure
@@ -26,8 +24,6 @@ date_ajout: 2026-12-15
 - 1 c.à. table sucre
 - 160 g eau
 - 1/4 t miel
-
-</div>
 
 ## Préparation
 

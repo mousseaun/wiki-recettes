@@ -8,8 +8,6 @@ date_ajout: 2026-12-15
 
 ## Ingrédients
 
-<div class="ingredients" markdown>
-
 - 500 g tomatilles coupées en deux (tomatillos)
 - 1 oignons coupé en quartiers
 - 1 poivron vert coupé en gros morceaux
@@ -20,8 +18,6 @@ date_ajout: 2026-12-15
 - sel
 - 25 g feuilles et tiges de coriandre, ciselées grossièrement
 - 20 ml jus de lime (1 lime)
-
-</div>
 
 ## Préparation
 

@@ -9,8 +9,6 @@ date_ajout: 2026-12-15
 
 ## Ingrédients
 
-<div class="ingredients" markdown>
-
 - 115 g tofu extra-ferme, égoutté
 - 250 g champignons cremini, parés et tranchés
 - 5 ml sel
@@ -28,8 +26,6 @@ date_ajout: 2026-12-15
 - 5 ml piment doux ou de paprika doux fumé
 - 115 g tempeh, émietté
 - 125 ml riz brun cuit
-
-</div>
 
 ## Préparation
 

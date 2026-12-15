@@ -8,8 +8,6 @@ date_ajout: 2026-12-15
 
 ## Ingrédients
 
-<div class="ingredients" markdown>
-
 - 80 g feuilles de basilic
 - 2 gousses d’ail
 - 110 g pignons rôtis
@@ -17,8 +15,6 @@ date_ajout: 2026-12-15
 - 60 g parmesan râpé
 - 200 g huile d’olive
 - sel
-
-</div>
 
 ## Préparation
 

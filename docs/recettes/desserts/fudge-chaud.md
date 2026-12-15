@@ -8,8 +8,6 @@ date_ajout: 2026-12-15
 
 ## Ingrédients
 
-<div class="ingredients" markdown>
-
 - 2 tasses crème 35 %
 - 60 g beurre salé
 - 80 g cassonade
@@ -17,8 +15,6 @@ date_ajout: 2026-12-15
 - 60 g chocolat mi-sucré
 - 150 g cacao européen
 - 1/2 c.à.thé vanille
-
-</div>
 
 ## Préparation
 

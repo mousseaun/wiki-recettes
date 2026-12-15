@@ -8,8 +8,6 @@ date_ajout: 2026-12-15
 
 ## Ingrédients
 
-<div class="ingredients" markdown>
-
 - 6 oeufs cuits dur, écrasés
 - 3 càs mayonnaise
 - 1 1/2 t oignons hachés et épongés
@@ -17,8 +15,6 @@ date_ajout: 2026-12-15
 - 2/3 t crème sûre
 - 3 4 oz (120 g) pots de caviar (peut-être plus)
 - 1 citron tranché mince
-
-</div>
 
 ### Préparation
 

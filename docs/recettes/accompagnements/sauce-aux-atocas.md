@@ -8,13 +8,9 @@ date_ajout: 2026-12-15
 
 ## Ingrédients
 
-<div class="ingredients" markdown>
-
 - 4 t atocas
 - 1 t miel ou sucre blanc
 - 1 t jus d'orange
-
-</div>
 
 ## Préparation
 

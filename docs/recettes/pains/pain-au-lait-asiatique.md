@@ -9,8 +9,6 @@ date_ajout: 2026-12-15
 
 ## Ingrédients
 
-<div class="ingredients" markdown>
-
 - 7 g levure sèche
 - 380 g farine à pain
 - 50 g sucre
@@ -20,8 +18,6 @@ date_ajout: 2026-12-15
 - 185 g lait
 - 65 g eau
 - 1 oeuf
-
-</div>
 
 ## Instructions
 

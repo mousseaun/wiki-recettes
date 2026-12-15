@@ -10,13 +10,9 @@ date_ajout: 2026-12-15
 
 ## Ingrédients
 
-<div class="ingredients" markdown>
-
 - 250 g fraises
 - 40 g sucre
 - 1 blanc d'oeuf
-
-</div>
 
 ## Préparation
 

@@ -9,8 +9,6 @@ date_ajout: 2026-12-15
 
 ## Ingrédients
 
-<div class="ingredients" markdown>
-
 - 45 ml miel
 - 15 ml sauce soya
 - 30 ml sauce aux huîtres
@@ -23,8 +21,6 @@ date_ajout: 2026-12-15
 - 3 branches céleri tranchées de biais
 - 300 g pois mange-tout
 - 4 oignons verts en troncons
-
-</div>
 
 ## Préparation
 

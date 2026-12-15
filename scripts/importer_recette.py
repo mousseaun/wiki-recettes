@@ -245,10 +245,10 @@ def vers_markdown(recette: dict, url: str | None, image: str | None = None) -> s
     if desc:
         corps += [desc, ""]
 
-    corps += ["## Ingrédients", "", '<div class="ingredients" markdown>', ""]
+    corps += ["## Ingrédients", ""]  # affichées en tableau par hooks/ingredients.py
     ingr = [nettoyer(i) for i in en_liste(recette.get("recipeIngredient") or recette.get("ingredients"))]
     corps += [f"- {i}" for i in ingr if i] or ["- (à compléter)"]
-    corps += ["", "</div>", ""]
+    corps.append("")
 
     corps += ["## Préparation", ""]
     secs = etapes(recette.get("recipeInstructions"))

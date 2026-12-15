@@ -8,8 +8,6 @@ date_ajout: 2026-12-15
 
 ## Ingrédients
 
-<div class="ingredients" markdown>
-
 - 1 tasse farine
 - 2 c.à.t. poudre à pâte
 - 2 c.à.s. sucre
@@ -17,8 +15,6 @@ date_ajout: 2026-12-15
 - 1 oeuf
 - 1 tasse lait
 - 1/2 c.à.t. vanille
-
-</div>
 
 ### Préparation
 

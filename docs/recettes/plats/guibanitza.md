@@ -9,8 +9,6 @@ date_ajout: 2026-12-15
 
 ## Ingrédients
 
-<div class="ingredients" markdown>
-
 - 1 paquet pâte filo
 - 5 oeufs
 - 350 g fromage fêta
@@ -18,8 +16,6 @@ date_ajout: 2026-12-15
 - 2 c.à.s. beurre fondu
 - 1/4 tasse huile végétale
 - 2 tasses soda (eau gazeuse naturelle)
-
-</div>
 
 ## Préparation
 

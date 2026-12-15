@@ -20,8 +20,6 @@ Gâteau simple qui cuit dans un sirop d'érable chaud ; le sirop se retrouve en 
 
 ## Ingrédients
 
-<div class="ingredients" markdown>
-
 **Sirop**
 
 - 375 ml (1 ½ tasse) de sirop d'érable
@@ -36,8 +34,6 @@ Gâteau simple qui cuit dans un sirop d'érable chaud ; le sirop se retrouve en 
 - 125 ml (½ tasse) de sucre
 - 2 œufs
 - 125 ml (½ tasse) de lait
-
-</div>
 
 ## Préparation
 

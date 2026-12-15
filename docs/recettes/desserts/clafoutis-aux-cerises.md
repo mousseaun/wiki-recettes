@@ -8,8 +8,6 @@ date_ajout: 2026-12-15
 
 ## Ingrédients
 
-<div class="ingredients" markdown>
-
 - 500 g cerises
 - 300 ml lait
 - 100 g farine
@@ -17,8 +15,6 @@ date_ajout: 2026-12-15
 - 3 oeufs
 - 1 pincée sel
 - 60 g beurre fondu
-
-</div>
 
 ## Préparation
 

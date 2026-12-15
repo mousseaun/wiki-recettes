@@ -9,8 +9,6 @@ date_ajout: 2026-12-15
 
 ## Ingrédients
 
-<div class="ingredients" markdown>
-
 - 1 boîte thon
 - 3 c. à soupe mayonnaise
 - 2 c. à soupe fromage à la crème
@@ -21,4 +19,3 @@ date_ajout: 2026-12-15
 
 Délicieux!
 
-</div>

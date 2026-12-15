@@ -43,10 +43,14 @@ des sites de recettes publient (voir la
 ## Apparence
 
 Le menu latéral, les couleurs (gris #666, taupe #92847b, liens #6799b1), la police Verdana
-et les ingrédients en bandes alternées reprennent le wiki PmWiki d'origine
+et les ingrédients en tableau zébré à 3 colonnes reprennent le wiki PmWiki d'origine
 (normandmousseau.com/wiki, thème « abitmodern »). Tout est dans `docs/stylesheets/recettes.css`.
 L'ordre des catégories est fixé dans `docs/.nav.yml`
 ([mkdocs-awesome-nav](https://lukasgeiter.github.io/mkdocs-awesome-nav/)).
+
+Les ingrédients s'écrivent en simple liste à puces (`- 375 ml de sirop d'érable`) ;
+`hooks/ingredients.py` les affiche en tableau quantité | unité | ingrédient. Les listes
+des sections Préparation, Notes, Source, etc. ne sont pas touchées.
 
 ## Travailler localement
 

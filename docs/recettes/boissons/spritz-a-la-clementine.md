@@ -8,8 +8,6 @@ date_ajout: 2026-12-15
 
 ## Ingrédients
 
-<div class="ingredients" markdown>
-
 - 1 oz apérol
 - 1/2 c.à.thé sucre
 - 1 oz jus de clémentine
@@ -17,8 +15,6 @@ date_ajout: 2026-12-15
 - 1 oz eau pétillante
 - 1/2 tranche de clémentine
 - glaçons
-
-</div>
 
 ## Préparation
 

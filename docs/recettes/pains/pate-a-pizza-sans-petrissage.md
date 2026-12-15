@@ -8,15 +8,11 @@ date_ajout: 2026-12-15
 
 ## Ingrédients
 
-<div class="ingredients" markdown>
-
 - 500 g farine tout-usage
 - 1/4 c.à.thé levure instantanée
 - 10 ml sel
 - 300 g eau à température du corps (37 ˚C)
 - 30 ml huile d’olive
-
-</div>
 
 ## Quantités
 

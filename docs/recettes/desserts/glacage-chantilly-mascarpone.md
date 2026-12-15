@@ -8,15 +8,11 @@ date_ajout: 2026-12-15
 
 ## Ingrédients
 
-<div class="ingredients" markdown>
-
 - 250 g mascarpone froid
 - 500 ml crème 35 % (une boîte de 473 ml fait l'affaire)
 - 5 ml vanille
 - 80 g sucre à glacer
 - 1 sachet gélatine
-
-</div>
 
 ## Préparation
 

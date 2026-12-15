@@ -9,8 +9,6 @@ date_ajout: 2026-12-15
 
 ## Ingrédients
 
-<div class="ingredients" markdown>
-
 - 400 g crevettes décortiquées
 - 400 g pétoncles
 - 250-300 ml bisque de homard ou jus de pétoncle
@@ -23,8 +21,6 @@ date_ajout: 2026-12-15
 - 125 ml vin blanc sec
 - 15 ml persil haché
 - sel et poivre, au goût
-
-</div>
 
 ## Préparation
 

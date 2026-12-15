@@ -10,16 +10,12 @@ date_ajout: 2026-12-15
 
 ## Ingrédients
 
-<div class="ingredients" markdown>
-
 - 60 g beurre ramolli
 - 80 g parmesan
 - 150 g farine
 - 1 grosse pincée de sel
 - 10 g thym frais
 - poivre moulu
-
-</div>
 
 ## Préparation
 

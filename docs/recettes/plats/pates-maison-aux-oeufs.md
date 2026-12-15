@@ -9,15 +9,11 @@ date_ajout: 2026-12-15
 
 ## Ingrédients
 
-<div class="ingredients" markdown>
-
 - 200 g farine tout usage
 - 100 g oeufs (environ 2 oeufs moyens)
 - eau
 
 Pour deux personnes, compter 200 g de farine et 100 g d’oeufs.
-
-</div>
 
 ## 1 Préparation
 

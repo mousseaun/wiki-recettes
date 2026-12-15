@@ -8,8 +8,6 @@ date_ajout: 2026-12-15
 
 ## Ingrédients
 
-<div class="ingredients" markdown>
-
 - 15 g levure
 - 1 kg farine à pain
 - 60 ml sucre
@@ -17,8 +15,6 @@ date_ajout: 2026-12-15
 - 1 c.à.thé sel
 - 3+1 oeufs (3 oeufs entier + le blanc du 4e oeuf (réserver le 4e jaune)
 - 250 ml lait
-
-</div>
 
 ## Préparation
 

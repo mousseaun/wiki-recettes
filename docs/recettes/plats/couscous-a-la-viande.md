@@ -9,8 +9,6 @@ date_ajout: 2026-12-15
 
 ## Ingrédients
 
-<div class="ingredients" markdown>
-
 - 50 g bacon ou lard fumé en lardons
 - 1 oignon haché
 - 1 poivron rouge haché
@@ -20,8 +18,6 @@ date_ajout: 2026-12-15
 - 1 kg mélange de légumes congelés en cubes
 - 4 c.à.thé bouillon de boeuf concentré (bovril)
 - 1/2 c.à.thé cumin
-
-</div>
 
 ## Couscous
 

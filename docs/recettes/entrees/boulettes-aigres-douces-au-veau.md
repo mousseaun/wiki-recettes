@@ -8,10 +8,6 @@ date_ajout: 2026-12-15
 
 ## Ingrédients
 
-<div class="ingredients" markdown>
-
-</div>
-
 ### Boulettes
 
 1 livre de veau

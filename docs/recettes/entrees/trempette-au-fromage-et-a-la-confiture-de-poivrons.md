@@ -8,12 +8,8 @@ date_ajout: 2026-12-15
 
 ## Ingrédients
 
-<div class="ingredients" markdown>
-
 - 200 g fromage de chèvre ou féta
 - 125 ml configure de poivrons rouges (voir dans les entrées) (au goût)
-
-</div>
 
 ## Préparation
 

@@ -8,8 +8,6 @@ date_ajout: 2026-12-15
 
 ## Ingrédients
 
-<div class="ingredients" markdown>
-
 - 1 tasse noix de Grenoble
 - 1 càt graines de cumin
 - 3 poivrons rouges rôtis et pelés
@@ -19,8 +17,6 @@ date_ajout: 2026-12-15
 - 1 càs eau
 - 1/2 tranche de pain grillé ou rassis
 - sel de mer
-
-</div>
 
 ### Préparation
 

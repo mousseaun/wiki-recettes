@@ -9,8 +9,6 @@ date_ajout: 2026-12-15
 
 ## Ingrédients
 
-<div class="ingredients" markdown>
-
 - 2 c.à.t. beurre
 - 4 c.à.t. huile
 - 2 livres boeuf haché
@@ -34,4 +32,3 @@ date_ajout: 2026-12-15
 - 1/4 c. thé tout-épice
 - sel, poivre, sucre
 
-</div>

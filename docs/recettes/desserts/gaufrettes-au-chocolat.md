@@ -8,8 +8,6 @@ date_ajout: 2026-12-15
 
 ## Ingrédients
 
-<div class="ingredients" markdown>
-
 - 200 g farine tout-usage
 - 75 g poudre de cacao foncée
 - 150 g sucre granulé blanc
@@ -19,8 +17,6 @@ date_ajout: 2026-12-15
 - 200 g beurre non salé, légèrement ramolli
 - 50 g lait
 - 5 g extrait de vanille
-
-</div>
 
 ## Instructions
 

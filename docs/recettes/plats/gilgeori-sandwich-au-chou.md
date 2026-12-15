@@ -9,8 +9,6 @@ date_ajout: 2026-12-15
 
 ## Ingrédients
 
-<div class="ingredients" markdown>
-
 - 90 g chou vert, tranché très finement
 - 40 g carotte, en julienne
 - 2 oignons verts, tranchés finement en diagonale
@@ -23,8 +21,6 @@ date_ajout: 2026-12-15
 - 1 tranche jambon (facultatif)
 - 1 tranche fromage fromage doux en tranches (facultatif)
 - Ketchup et mayonnaise, au goût
-
-</div>
 
 ## Préparation
 

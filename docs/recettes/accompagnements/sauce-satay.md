@@ -8,8 +8,6 @@ date_ajout: 2026-12-15
 
 ## Ingrédients
 
-<div class="ingredients" markdown>
-
 - 120 g beurre de cacahuètes
 - 200 ml lait de coco
 - 30 ml sauce soja sucrée (*kecap manis*) - si on n'en a pas, remplacer par 20 ml sauce soya + 10 ml de sucre brun
@@ -19,8 +17,6 @@ date_ajout: 2026-12-15
 - 10 ml curry (rouge ou jaune, selon vos préférences)
 - 5 ml huile de sésame
 - Sel et poivre noir, selon votre goût (pas vraiment nécessaire)
-
-</div>
 
 ## Préparation
 

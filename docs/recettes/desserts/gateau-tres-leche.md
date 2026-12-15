@@ -8,8 +8,6 @@ date_ajout: 2026-12-15
 
 ## Ingrédients
 
-<div class="ingredients" markdown>
-
 - 9 oeufs (séparés)
 - 1 et 1/3 tasses sucre granulé
 - 1 c.à.thé vanille
@@ -21,8 +19,6 @@ date_ajout: 2026-12-15
 - 1 boîte lait évaporé écrémé
 - 1 tasse sucre en poudre
 - Fraises pour décorer
-
-</div>
 
 ## Préparation
 

@@ -8,8 +8,6 @@ date_ajout: 2026-12-15
 
 ## Ingrédients
 
-<div class="ingredients" markdown>
-
 - 250 g fromage à la crème, ramolli
 - 125 g crème sure ou de yogourt grec nature
 - 2 boîtes (6,5 onces) palourdes entières (1 tasse), hachées grossièrement (conservez le jus de palourdes)
@@ -22,8 +20,6 @@ date_ajout: 2026-12-15
 - 5 ml sauce de poisson (facultatif) ou de jus de palourdes, et plus au goût
 - Sel, si nécessaire, et poivre noir fraîchement moulu
 - 60 ml parmesan râpé
-
-</div>
 
 ## Préparation
 

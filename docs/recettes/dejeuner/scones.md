@@ -8,8 +8,6 @@ date_ajout: 2026-12-15
 
 ## Ingrédients
 
-<div class="ingredients" markdown>
-
 - 250 g farine
 - 90 g sucre
 - 1/4 c.à.thé sel
@@ -19,8 +17,6 @@ date_ajout: 2026-12-15
 - 1 oeuf
 - 7,5 ml extrait de vanille
 - 250-375 ml petits fruits, pépites de chocolat, etc.
-
-</div>
 
 ## Préparation
 

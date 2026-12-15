@@ -8,14 +8,10 @@ date_ajout: 2026-12-15
 
 ## Ingrédients
 
-<div class="ingredients" markdown>
-
 - 400 g fraises
 - 150 g pâte d'amande
 
 1 moule à cercle de 20 cm de diamètre
-
-</div>
 
 ### Génoise
 

@@ -9,8 +9,6 @@ date_ajout: 2026-12-15
 
 ## Ingrédients
 
-<div class="ingredients" markdown>
-
 - 500 g fèves noires séchées
 - 1 oignon moyen, haché
 - 1 poivron vert, haché
@@ -21,8 +19,6 @@ date_ajout: 2026-12-15
 - 2 l eau
 - 150 ml vinaigre de cidre ou vinaigre blanc
 - 15 ml cumin
-
-</div>
 
 ## Préparation
 

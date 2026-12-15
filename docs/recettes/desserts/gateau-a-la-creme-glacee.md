@@ -8,16 +8,12 @@ date_ajout: 2026-12-15
 
 ## Ingrédients
 
-<div class="ingredients" markdown>
-
 - 1/2 recette gâteau éponge ou gâteau des anges
 - 2 tasses fraises
 - 1/2 lime ou citron
 - 2 litres crème glacée à la vanille
 - 500 ml crème 35 % à fouetter
 - sucre en poudre
-
-</div>
 
 ### Préparation
 

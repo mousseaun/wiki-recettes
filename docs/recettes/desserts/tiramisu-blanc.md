@@ -8,8 +8,6 @@ date_ajout: 2026-12-15
 
 ## Ingrédients
 
-<div class="ingredients" markdown>
-
 - 3/4 tasse expresso chaud
 - 1 tasse sucre
 - 1/2 tasse lait
@@ -19,8 +17,6 @@ date_ajout: 2026-12-15
 - 1 tasse crème 35 %
 - 24 doigts de dame, cassés en deux
 - 100 g chocolat blanc en copeaux
-
-</div>
 
 ## Pour l'orange
 

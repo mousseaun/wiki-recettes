@@ -9,8 +9,6 @@ date_ajout: 2026-12-15
 
 ## Ingrédients
 
-<div class="ingredients" markdown>
-
 - 7,5 g levure sèche
 - 380 g farine tout-usage
 - 20 g gluten
@@ -18,8 +16,6 @@ date_ajout: 2026-12-15
 - 10 g sucre
 - 5 g sel
 - 230 g eau
-
-</div>
 
 ## Préparation
 

@@ -9,8 +9,6 @@ date_ajout: 2026-12-15
 
 ## Ingrédients
 
-<div class="ingredients" markdown>
-
 - 50 ml farine
 - 10 ml origan séché
 - 2 ml thym séché
@@ -35,8 +33,6 @@ date_ajout: 2026-12-15
 5. faire cuire, avec le couvercle, de 8 à 10 heures à basse température ou de 4 à 6 heures à haute température
 6. incorporer le poivron vert et faire cuire 20 minutes additionnelles à haute température
 7. servir et garnir de persil de fromage feta
-
-</div>
 
 ### Trucs
 

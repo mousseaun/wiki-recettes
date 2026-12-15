@@ -8,16 +8,12 @@ date_ajout: 2026-12-15
 
 ## Ingrédients
 
-<div class="ingredients" markdown>
-
 - 1 livre oeufs de carpe
 - 1/2 tasse crème fraîche
 - 1 gousse ail écrasée
 - 1/2 citron jus
 - poivre
 - 1/2 tasse huile d'olive
-
-</div>
 
 ## Préparation
 

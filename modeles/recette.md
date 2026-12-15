@@ -22,12 +22,8 @@ Courte description (origine, occasion, ce qui la rend spéciale).
 
 ## Ingrédients
 
-<div class="ingredients" markdown>
-
 - 500 g de …
 - 2 c. à soupe de …
-
-</div>
 
 ## Préparation
 

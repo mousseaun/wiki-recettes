@@ -9,8 +9,6 @@ date_ajout: 2026-12-15
 
 ## Ingrédients
 
-<div class="ingredients" markdown>
-
 - 5 g levure sèche
 - 400 g farine tout-usage
 - 20 g gluten (ou 400 + 20 gluten)
@@ -18,8 +16,6 @@ date_ajout: 2026-12-15
 - 10 g sucre
 - 30 g beurre en cubes
 - 310 g eau
-
-</div>
 
 ## Préparation
 

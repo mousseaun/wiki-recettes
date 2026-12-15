@@ -10,8 +10,6 @@ date_ajout: 2026-12-15
 
 ## Ingrédients
 
-<div class="ingredients" markdown>
-
 - 100gfarine 1/2c. à thépoudre à pâte 1/4c. à thésel 1 oeufs 100gsucre 110gbeurre non salé tempéré 1 zeste d'un citron Attach:madeleines.jpg
 - 100 g farine
 - 1/2 c. à thé poudre à pâte
@@ -20,8 +18,6 @@ date_ajout: 2026-12-15
 - 100 g sucre
 - 110 g beurre non salé tempéré
 - 1 zeste d'un citron
-
-</div>
 
 ### Préparation
 

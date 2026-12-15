@@ -9,8 +9,6 @@ date_ajout: 2026-12-15
 
 ## Ingrédients
 
-<div class="ingredients" markdown>
-
 - 1 gigot d'agneau de 5 1/5 à 6 lbs
 - 1 c. à thé sel
 - 1 c. à thé gingembre moulu
@@ -32,8 +30,6 @@ date_ajout: 2026-12-15
 Épaissir, si désirer, le jus avec la fécule de maïs.
 
 Au choix: préparer un gratin de pommes de terre aux oignons ou faire des patates au jus.
-
-</div>
 
 ### Patates au jus
 

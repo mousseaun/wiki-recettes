@@ -8,8 +8,6 @@ date_ajout: 2026-12-15
 
 ## Ingrédients
 
-<div class="ingredients" markdown>
-
 - 1 l farine
 - 25 ml poudre à pâte
 - 7 ml muscade
@@ -18,8 +16,6 @@ date_ajout: 2026-12-15
 - 3 oeufs
 - 7 ml vanille
 - 200 ml lait
-
-</div>
 
 ## Préparation
 

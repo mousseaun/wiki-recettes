@@ -8,16 +8,12 @@ date_ajout: 2026-12-15
 
 ## Ingrédients
 
-<div class="ingredients" markdown>
-
 - 200 g bacon cuit au four, haché
 - 125 ml dattes Medjool dénoyautées et coupées en dés (environ 8 dattes)
 - 60 ml noix de Grenoble ou noisettes, hachées grossièrement
 - 15 ml persil plat, ciselé
 - 120 g fromage bleu émietté
 - 1 boîte 24 petites coquilles à hors-d'oeuvre (de type Siljans)
-
-</div>
 
 ## Préparation
 

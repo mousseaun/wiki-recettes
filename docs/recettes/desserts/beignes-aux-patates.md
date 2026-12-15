@@ -8,8 +8,6 @@ date_ajout: 2026-12-15
 
 ## Ingrédients
 
-<div class="ingredients" markdown>
-
 - 2 tasses patates pilées sans beurre ni lait
 - 2 tasses sucre
 - 2 tasses lait
@@ -19,8 +17,6 @@ date_ajout: 2026-12-15
 - 1 c.à.thé soda
 - 1 pincée sel
 - 8 tasses farine
-
-</div>
 
 ## Sirop pour tremper
 

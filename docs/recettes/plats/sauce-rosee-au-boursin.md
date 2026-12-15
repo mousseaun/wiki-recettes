@@ -9,8 +9,6 @@ date_ajout: 2026-12-15
 
 ## Ingrédients
 
-<div class="ingredients" markdown>
-
 - 1 oignon
 - 3 gousses d'ail
 - 1 Boursin chèvre et romarin
@@ -18,8 +16,6 @@ date_ajout: 2026-12-15
 - 3/4 t. bouillon de poulet
 - 1/2 t. crème 35 %
 - sel et poivre
-
-</div>
 
 ## Préparation
 

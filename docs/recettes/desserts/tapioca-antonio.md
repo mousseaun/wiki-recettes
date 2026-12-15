@@ -8,15 +8,11 @@ date_ajout: 2026-12-15
 
 ## Ingrédients
 
-<div class="ingredients" markdown>
-
 - 90 ml petit tapioca
 - 1 boîte lait condensé sucré
 - 1 boîte lait évaporé
 - 2 oeufs
 - 5 ml vanille
-
-</div>
 
 ## Préparation
 

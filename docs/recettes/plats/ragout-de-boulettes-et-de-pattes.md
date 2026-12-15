@@ -9,8 +9,6 @@ date_ajout: 2026-12-15
 
 ## Ingrédients
 
-<div class="ingredients" markdown>
-
 - 2 à 4 pattes de porc
 - 2 oignons en quartiers
 - 3 livres porc haché
@@ -22,8 +20,6 @@ date_ajout: 2026-12-15
 - 12 tasses d'eau bouillante
 - 360 ml de farine grillée (2 c. à t. de farine par tasse d'eau)
 - sel et poivre
-
-</div>
 
 ### Cuisson des pattes
 

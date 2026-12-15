@@ -8,15 +8,11 @@ date_ajout: 2026-12-15
 
 ## Ingrédients
 
-<div class="ingredients" markdown>
-
 - 450 g farine T65
 - 50 g farine de seigle
 - 377 ml eau
 - 120 g levain liquide (50/50)
 - 11 g sel
-
-</div>
 
 ## Préparation
 

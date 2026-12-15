@@ -8,8 +8,6 @@ date_ajout: 2026-12-15
 
 ## Ingrédients
 
-<div class="ingredients" markdown>
-
 - 1 tasse lait chaud
 - 2 paquets levure sèche
 - 1/3 t sucre
@@ -21,8 +19,6 @@ date_ajout: 2026-12-15
 - 2 c. à thé vanille
 - 3 à 4 t. farine
 - 1 oeuf battu avec un peu de lait
-
-</div>
 
 ## Préparation
 

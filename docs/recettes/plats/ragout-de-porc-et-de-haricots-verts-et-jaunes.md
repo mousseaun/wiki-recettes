@@ -9,8 +9,6 @@ date_ajout: 2026-12-15
 
 ## Ingrédients
 
-<div class="ingredients" markdown>
-
 - 1,3 kg Épaule de porc picnic en dégraissé et coupé en cubes de 2-3 cm
 - 1 jus lime
 - Épices latino (total sazonador)
@@ -24,8 +22,6 @@ date_ajout: 2026-12-15
 - 5 ml cumin moulu
 - 350 ml coulis de tomate
 - 1 kg fèves jaunes et vertes
-
-</div>
 
 ## Préparation
 

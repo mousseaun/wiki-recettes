@@ -8,8 +8,6 @@ date_ajout: 2026-12-15
 
 ## Ingrédients
 
-<div class="ingredients" markdown>
-
 - 260 g farine tout-usage (2 1/4 tasses)
 - 2 1/4 c.à.thé levure active
 - 125 ml yogourt nature
@@ -25,8 +23,6 @@ On peut utiliser du yogourt grec, dans ce cas, il faut mettre un peu plus d’ea
 - 160 ml eau tiède
 - 1/2 c.à.thé sel
 - beurre fondu pour badigeonner les pains cuits
-
-</div>
 
 ## Préparation
 

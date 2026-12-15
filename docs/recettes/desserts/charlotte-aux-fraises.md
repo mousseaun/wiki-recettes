@@ -8,8 +8,6 @@ date_ajout: 2026-12-15
 
 ## Ingrédients
 
-<div class="ingredients" markdown>
-
 - 400 g fraises équeutées et coupées en tranches
 - 200 g fraises pour la décoration
 - 1 citron
@@ -22,8 +20,6 @@ date_ajout: 2026-12-15
 - 1 c.à.t. fécule de maïs
 - 1 sachet gélatine démêlé dans 1/4 t d'eau froide
 - 1/2 recette [biscuits à la cuiller](https://normandmousseau.com/wiki/pmwiki.php?n=Main.Biscuits%c3%80LaCuiller) (voir autre recette)
-
-</div>
 
 ### Préparation
 

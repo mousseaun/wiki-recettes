@@ -8,8 +8,6 @@ date_ajout: 2026-12-15
 
 ## Ingrédients
 
-<div class="ingredients" markdown>
-
 - 6 c.à.soupe beurre
 - 1 kg grains de maïs congelés ou frais (environ 6½ tasses)
 - 4 oignons verts tranchés
@@ -20,8 +18,6 @@ date_ajout: 2026-12-15
 - 1 tasse crème sure
 - 2 gros oeufs
 - 1/2 tasse cheddar ou de parmesan fraîchement râpé
-
-</div>
 
 ## Préparation
 

@@ -9,8 +9,6 @@ date_ajout: 2026-12-15
 
 ## Ingrédients
 
-<div class="ingredients" markdown>
-
 - 300 ml fèves noires
 - 1,50 l eau (utiliser 1,1 l si pour les fèves seulement)
 - 200-250 g porc fumé
@@ -28,8 +26,6 @@ date_ajout: 2026-12-15
 - 2 parts riz
 - 3 parts bouillon des fèves
 - sel
-
-</div>
 
 ## Préparation des fèves
 

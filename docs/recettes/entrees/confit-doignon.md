@@ -8,8 +8,6 @@ date_ajout: 2026-12-15
 
 ## Ingrédients
 
-<div class="ingredients" markdown>
-
 - 1,5 kg oignons tranchés
 - 120 g beurre
 - 150 g cassonade
@@ -17,8 +15,6 @@ date_ajout: 2026-12-15
 - 125 g vinaigre balsamique ou de xérès
 - 250 g vin rouge ou porto
 - sel et poivre
-
-</div>
 
 ## Préparation
 

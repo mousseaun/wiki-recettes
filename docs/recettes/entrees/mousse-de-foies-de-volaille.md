@@ -10,8 +10,6 @@ date_ajout: 2026-12-15
 
 ## Ingrédients
 
-<div class="ingredients" markdown>
-
 - 2 échalotes françaises
 - 185 g beurre salé
 - 170 g Riesling
@@ -20,8 +18,6 @@ date_ajout: 2026-12-15
 - 2 pincées poivre
 - 2 c.à.soupe cognac
 - 0,5 c.à.thé sel
-
-</div>
 
 ## Préparation
 

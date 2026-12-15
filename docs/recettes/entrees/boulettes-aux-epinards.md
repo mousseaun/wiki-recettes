@@ -8,15 +8,11 @@ date_ajout: 2026-12-15
 
 ## Ingrédients
 
-<div class="ingredients" markdown>
-
 - 2 paquets épinards congelés en morceaux
 - 1/3 livre beurre fondu
 - 6 oeufs
 - 1 tasse parmesan
 - 1 boîte farce au pain de Grissol
-
-</div>
 
 ### Préparation
 

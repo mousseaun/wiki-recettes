@@ -8,8 +8,6 @@ date_ajout: 2026-12-15
 
 ## Ingrédients
 
-<div class="ingredients" markdown>
-
 - 5 ml levure instantanée
 - 5 ml miel
 - 250 ml eau tiède
@@ -20,8 +18,6 @@ date_ajout: 2026-12-15
 - Fleur de sel, au goût
 
 **Note**: Pour un plat 9x13'', il faut doubler la recette
-
-</div>
 
 ## Préparation
 

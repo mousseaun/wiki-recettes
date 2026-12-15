@@ -8,8 +8,6 @@ date_ajout: 2026-12-15
 
 ## Ingrédients
 
-<div class="ingredients" markdown>
-
 - 3 feuilles de laurier
 - 650 g saucisse kolbasa
 - 750 g eau
@@ -21,8 +19,6 @@ date_ajout: 2026-12-15
 - 80 g mie de pain au levain
 - 125 ml crème fraîche
 - sel et poivre
-
-</div>
 
 ## Préparation
 

@@ -9,8 +9,6 @@ date_ajout: 2026-12-15
 
 ## Ingrédients
 
-<div class="ingredients" markdown>
-
 - 500 g porc en cube
 - 2 grosses patates en cube
 - 1 oignon haché
@@ -26,8 +24,6 @@ date_ajout: 2026-12-15
 - sel et poive
 - 30 ml chapelure
 - 30 ml amandes en poudre
-
-</div>
 
 ## Préparation au presto
 

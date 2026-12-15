@@ -8,8 +8,6 @@ date_ajout: 2026-12-15
 
 ## Ingrédients
 
-<div class="ingredients" markdown>
-
 - 15 ml huile d’olive
 - 125 ml échalotes sèches (françaises) hachées
 - 125 ml chorizo coupé en très petits dés
@@ -20,8 +18,6 @@ date_ajout: 2026-12-15
 - 45 ml persil frais haché
 - Sel et poivre au goût
 - 1 boîte 24 petites coquilles à hors-d'oeuvre (de type Siljans)
-
-</div>
 
 ## Préparation
 

@@ -9,16 +9,12 @@ date_ajout: 2026-12-15
 
 ## Ingrédients
 
-<div class="ingredients" markdown>
-
 - 1,5 kg patates blanches
 - 300 gr crème fraîche (1 contenant)
 - 750 gr lait
 - pointe muscade
 - 1 gousse ail
 - sel et poivre
-
-</div>
 
 ## Préparation
 

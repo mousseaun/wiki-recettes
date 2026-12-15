@@ -9,8 +9,6 @@ date_ajout: 2026-12-15
 
 ## Ingrédients
 
-<div class="ingredients" markdown>
-
 - 600 g poitrine ou hauts de cuisse de poulet
 - jus d’orange
 - 1 c à thé ail haché
@@ -23,8 +21,6 @@ date_ajout: 2026-12-15
 - 2 c à table beurre
 - 1 boîte petits pois
 - set et poivre
-
-</div>
 
 ## Préparation
 

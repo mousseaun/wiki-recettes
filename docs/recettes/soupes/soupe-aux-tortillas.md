@@ -8,8 +8,6 @@ date_ajout: 2026-12-15
 
 ## Ingrédients
 
-<div class="ingredients" markdown>
-
 - 1 boîte tomates broyées ou en morceau (796 ml)
 - 1 petit oignon haché fin
 - 3 gousses d'ail émincé
@@ -25,8 +23,6 @@ date_ajout: 2026-12-15
 - 1 avocat en tranches
 - 1 lime
 - 50 g fromage fêta
-
-</div>
 
 ## Préparation
 

@@ -37,7 +37,7 @@ def conv(titre="Soupe test", etiquettes=None):
 
 def test_ingredients_en_liste_zebree():
     md, _ = conv()
-    assert "## Ingrédients\n\n<div class=\"ingredients\" markdown>\n\n- 1 grosse boîte haricots noirs\n- 3 tomates épépinées\n- Fromage râpé\n\n</div>" in md
+    assert "## Ingrédients\n\n- 1 grosse boîte haricots noirs\n- 3 tomates épépinées\n- Fromage râpé\n\n## Préparation" in md
 
 
 def test_preparation_source_et_liens():
@@ -77,5 +77,5 @@ def test_ingredients_sans_titre_avec_sous_listes():
     <p><em>Crémage</em></p><ul><li>250 g fromage</li></ul><h3>Préparation</h3><ol><li>Cuire.</li></ol></div>"""
     e = mig.Entree("Main.G", "Gâteau test", "desserts")
     md, _ = mig.vers_markdown(e, BeautifulSoup(page, "html.parser").select_one("#wikitext"), URL)
-    assert '## Ingrédients\n\n<div class="ingredients" markdown>\n\n*Gâteau*\n\n- 2 tasses sucre' in md
-    assert "</div>\n\n## Préparation\n\n1. Cuire." in md
+    assert '## Ingrédients\n\n*Gâteau*\n\n- 2 tasses sucre' in md
+    assert "- 250 g fromage\n\n## Préparation\n\n1. Cuire." in md

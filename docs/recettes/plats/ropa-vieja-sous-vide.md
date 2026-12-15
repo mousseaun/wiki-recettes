@@ -9,8 +9,6 @@ date_ajout: 2026-12-15
 
 ## Ingrédients
 
-<div class="ingredients" markdown>
-
 - 1 kg boeuf (avec longues fibres)
 - 250 ml oignon en lanières
 - 15 ml ail haché
@@ -27,8 +25,6 @@ date_ajout: 2026-12-15
 - 30 ml jus de lime
 - 125 ml olives farcies
 - 2 feuilles de laurier
-
-</div>
 
 ## Préparation
 

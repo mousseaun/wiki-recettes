@@ -9,8 +9,6 @@ date_ajout: 2026-12-15
 
 ## Ingrédients
 
-<div class="ingredients" markdown>
-
 - ½ tasse oignons verts hachés
 - 2 cuillères à soupe sauce soja faible en sodium
 - 2 cuillères à soupe ail émincé
@@ -18,8 +16,6 @@ date_ajout: 2026-12-15
 - 1 cuillère à thé poivre noir fraîchement moulu
 - ½ tasse craquelins Ritz finement écrasés (12 craquelins)
 - 1 livre boeuf haché (rond ou mandrin)
-
-</div>
 
 ## Préparation
 

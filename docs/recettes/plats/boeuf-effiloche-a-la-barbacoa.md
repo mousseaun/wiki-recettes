@@ -9,13 +9,9 @@ date_ajout: 2026-12-15
 
 ## Ingrédients
 
-<div class="ingredients" markdown>
-
 - 1 à 1,3 kg rôti de palette ou d'épaule de boeuf, 5 lm d'épaisseur, environ
 - huile pour dorer le boeuf
 - 3 feuilles laurier
-
-</div>
 
 ### Sauce
 

@@ -9,8 +9,6 @@ date_ajout: 2026-12-15
 
 ## Ingrédients
 
-<div class="ingredients" markdown>
-
 - 700 à 1000 g poitrine de boeuf (*brisket*)
 - 125 ml sherry
 - 1 boîte consommé
@@ -19,8 +17,6 @@ date_ajout: 2026-12-15
 - 1 oignons tranché
 - 45 ml moutarde de dijon
 - sel et poivre
-
-</div>
 
 ## Préparation
 

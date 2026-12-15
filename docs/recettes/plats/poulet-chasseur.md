@@ -9,8 +9,6 @@ date_ajout: 2026-12-15
 
 ## Ingrédients
 
-<div class="ingredients" markdown>
-
 - 375 ml bouillon de bœuf
 - 14 g bolets séchés
 - 4 cuisses de poulet
@@ -24,8 +22,6 @@ date_ajout: 2026-12-15
 - 125 ml vin blanc sec
 - 5 ml estragon frais, ciselé
 - 80 ml crème 35 %
-
-</div>
 
 ## Préparation
 

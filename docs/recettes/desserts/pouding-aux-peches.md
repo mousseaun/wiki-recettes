@@ -8,8 +8,6 @@ date_ajout: 2026-12-15
 
 ## Ingrédients
 
-<div class="ingredients" markdown>
-
 - 6 tasses pêches en morceau 1,5 l
 - 1/2 tasse beurre 115 g
 - 2 tasses sucre granulé (séparé) 400 g
@@ -17,8 +15,6 @@ date_ajout: 2026-12-15
 - 1 c.à.soupe poudre à pâte 15 ml
 - 1 pincée sel
 - 1 tasse lait 250 ml
-
-</div>
 
 ## Préparation
 

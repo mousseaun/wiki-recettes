@@ -9,8 +9,6 @@ date_ajout: 2026-12-15
 
 ## Ingrédients
 
-<div class="ingredients" markdown>
-
 - 250 g porc haché maigre
 - 250 g poulet haché
 - 250 g boeuf haché maigre
@@ -20,8 +18,6 @@ date_ajout: 2026-12-15
 - 300 ml chapelure
 - sel au goût
 - poivre au goût
-
-</div>
 
 ### Cuisson
 

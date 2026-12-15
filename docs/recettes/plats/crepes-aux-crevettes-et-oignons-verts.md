@@ -9,8 +9,6 @@ date_ajout: 2026-12-15
 
 ## Ingrédients
 
-<div class="ingredients" markdown>
-
 - 3/4 t farine
 - 30 ml farine de riz
 - 30 ml fécule de maïs
@@ -21,8 +19,6 @@ date_ajout: 2026-12-15
 - 300-350 g crevettes
 - 8 oignons verts
 - 1 oeuf battu
-
-</div>
 
 ## Sauce
 

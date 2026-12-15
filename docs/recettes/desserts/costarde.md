@@ -10,14 +10,10 @@ date_ajout: 2026-12-15
 
 ## Ingrédients
 
-<div class="ingredients" markdown>
-
 - 250 ml fèves noires
 - 1,25 l eau
 - 150 g lard salé
 - 1 oignon
-
-</div>
 
 ## Préparation des fèves
 

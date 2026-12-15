@@ -8,16 +8,12 @@ date_ajout: 2026-12-15
 
 ## Ingrédients
 
-<div class="ingredients" markdown>
-
 - 1 gros oignon tranché mince
 - 2 càs huile olive
 - 1 tasse chorizo espagnol haché
 - 2 pommes de terre épluchées et tranchées minces
 - 5 oeufs battus légèrement
 - sel et poivre
-
-</div>
 
 ### Préparation
 

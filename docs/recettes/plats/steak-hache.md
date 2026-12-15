@@ -9,8 +9,6 @@ date_ajout: 2026-12-15
 
 ## Ingrédients
 
-<div class="ingredients" markdown>
-
 - 2 lbs boeuf haché
 - 2 càs ail en purée
 - 1 enveloppe Goya au safran
@@ -19,8 +17,6 @@ date_ajout: 2026-12-15
 - 1 gros oignon tranché
 - 1/2 paquet boursin
 - 1/2 tasse porto blanc
-
-</div>
 
 ## Préparation
 

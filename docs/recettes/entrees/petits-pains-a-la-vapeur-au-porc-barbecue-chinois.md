@@ -8,8 +8,6 @@ date_ajout: 2026-12-15
 
 ## Ingrédients
 
-<div class="ingredients" markdown>
-
 - 2 sachets gélatine sans saveur
 - 1/2 tasse eau
 - 1 bte crème de tomates (10 oz.)
@@ -19,8 +17,6 @@ date_ajout: 2026-12-15
 - 1 tasse mayonnaise
 - 340 g crevettes nordiques
 - Sel et poivre
-
-</div>
 
 ### Préparation
 

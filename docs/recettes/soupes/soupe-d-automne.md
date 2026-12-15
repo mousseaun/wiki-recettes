@@ -8,8 +8,6 @@ date_ajout: 2026-12-15
 
 ## Ingrédients
 
-<div class="ingredients" markdown>
-
 - 1 courge musquée (butternut) de taille moyenne (2-3 tasses de chaire cuite)
 - 1 gros oignon espagnol, émincé (environ 3 tasses)
 - 1 c à soupe d'huile végétale
@@ -23,8 +21,6 @@ date_ajout: 2026-12-15
 - 1 1/2 tasses jus de tomate
 - 1 tasse jus de pomme
 - 1 tasse jus d'orange
-
-</div>
 
 ### Préparation
 

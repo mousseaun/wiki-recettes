@@ -9,8 +9,6 @@ date_ajout: 2026-12-15
 
 ## Ingrédients
 
-<div class="ingredients" markdown>
-
 - 2 poulets de Cornouailles
 - 2 c.à.thé poudre d’ail
 - 2 c.à.thé piment d’Espelette ou paprika fumé
@@ -23,8 +21,6 @@ date_ajout: 2026-12-15
 - huile d’olive
 
 Note: on a besoin d’une brique enveloppée de papier d’aluminium
-
-</div>
 
 ## Préparation
 

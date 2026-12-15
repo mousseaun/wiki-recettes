@@ -9,8 +9,6 @@ date_ajout: 2026-12-15
 
 ## Ingrédients
 
-<div class="ingredients" markdown>
-
 - 500 g hauts de cuisse dépiautés (4-5 morceaux)
 - 60 ml yoghourt grec
 - 60 ml lait
@@ -24,8 +22,6 @@ date_ajout: 2026-12-15
 - 2 oeufs
 - 500 ml rice crispies écrasés
 - 30 ml huile d'olive
-
-</div>
 
 ## Préparation
 

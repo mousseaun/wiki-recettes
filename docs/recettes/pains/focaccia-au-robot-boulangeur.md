@@ -8,16 +8,12 @@ date_ajout: 2026-12-15
 
 ## Ingrédients
 
-<div class="ingredients" markdown>
-
 - 8 g levure sèche (2 1/4 c. à thé)
 - 500 g farine à pain
 - 260 g eau
 - 65 g huile d'olive
 - 1,5 c.à.thé sel
 - 15 ml romarin séché ou origan séché
-
-</div>
 
 ## Préparation
 

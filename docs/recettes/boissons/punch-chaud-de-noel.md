@@ -8,8 +8,6 @@ date_ajout: 2026-12-15
 
 ## Ingrédients
 
-<div class="ingredients" markdown>
-
 - 12 clous de girofle
 - 1 bâton de cannelle
 - 1 citron coupé en tranches fines
@@ -26,4 +24,3 @@ date_ajout: 2026-12-15
 
 Source: Jeanne Benoît
 
-</div>

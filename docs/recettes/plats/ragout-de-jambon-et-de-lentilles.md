@@ -9,8 +9,6 @@ date_ajout: 2026-12-15
 
 ## Ingrédients
 
-<div class="ingredients" markdown>
-
 - 750 ml jambon cuit haché
 - 2 carottes, hachées
 - 2 branches de céleri, hachées
@@ -25,8 +23,6 @@ date_ajout: 2026-12-15
 1. Dans la mijoteuse, bien mélanger tout les ingrédients sauf le persil
 2. Mettre le couvercle et cuire à basse température de 6 à 8 heures ou à haute température de 3 à 4 heures jusqu'à ce que les légumes et les lentilles soient cuits
 3. Ajouter le persil au moment de servir
-
-</div>
 
 ### Commentaire
 

@@ -8,15 +8,11 @@ date_ajout: 2026-12-15
 
 ## Ingrédients
 
-<div class="ingredients" markdown>
-
 - 240 g farine de blé
 - 1/2 c. à thé sel
 - 1/2 c. à thé poudre à pâte
 - 35 g saindoux (ou huile
 - 125 g eau chaude
-
-</div>
 
 ## Préparation
 

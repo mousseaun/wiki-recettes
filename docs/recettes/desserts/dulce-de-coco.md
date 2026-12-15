@@ -8,15 +8,11 @@ date_ajout: 2026-12-15
 
 ## Ingrédients
 
-<div class="ingredients" markdown>
-
 - 2 tasses coco rapé
 - 3 tasses eau
 - 2 tasses sucre
 - 2 c.à.s sirop de maïs
 - 1 pincée canelle
-
-</div>
 
 ## Préparation
 

@@ -9,8 +9,6 @@ date_ajout: 2026-12-15
 
 ## Ingrédients
 
-<div class="ingredients" markdown>
-
 - 1kgfilets de porc 3/4tassesauce soya 1/4tassevin chinois ou xerès 1/4tassesucre 2c.à.s.sauce hoisin 1/2c.à.t.colorant rouge (facultatif) Attach:porc-bbq.jpg
 - 1 kg filets de porc
 - 3/4 tasse sauce soya
@@ -18,8 +16,6 @@ date_ajout: 2026-12-15
 - 1/4 tasse sucre
 - 2 c.à.s. sauce hoisin
 - 1/2 c.à.t. colorant rouge (facultatif)
-
-</div>
 
 ### Préparation
 
