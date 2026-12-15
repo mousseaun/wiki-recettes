@@ -97,3 +97,40 @@
   .md-sidebar--primary .md-nav__link { margin-top: .5em; padding: 0; }
   .md-sidebar--primary .md-nav--primary .md-nav__item { border-top: none; }
 }
+
+/* Colonne de gauche en panneau gris foncé, comme le PmWiki (#666, texte clair),
+   bien séparée du contenu, à toutes les largeurs où elle est affichée. */
+@media screen and (min-width: 45em) {
+  .md-sidebar--primary .md-sidebar__scrollwrap { background: transparent !important; }
+  .md-sidebar--primary .md-sidebar__inner,
+  .md-sidebar--primary .md-nav--primary { position: static !important; transform: none !important; }
+  .md-sidebar--primary .md-nav--primary {
+    background: #666 !important;
+    border-radius: .2rem;
+    margin: .6rem .4rem 0 0;
+    overflow: hidden;
+  }
+  .md-sidebar--primary .md-nav--primary > .md-nav__title { display: none; }
+  .md-sidebar--primary .md-nav__list { padding: 0 !important; background: transparent !important; }
+  .md-sidebar--primary .md-nav__item { padding: 0 !important; border: none !important; border-bottom: 1px solid #5a5a5a !important; }
+  .md-sidebar--primary .md-nav__item:last-child { border-bottom: none; }
+  .md-sidebar--primary .md-nav__link,
+  .md-sidebar--primary .md-nav__container > .md-nav__link {
+    display: block;
+    margin: 0 !important;
+    padding: .45rem .8rem !important;
+    color: #eee !important;
+  }
+  .md-sidebar--primary .md-nav__container { display: block; }
+  .md-sidebar--primary .md-nav__link:hover,
+  .md-sidebar--primary .md-nav__link--active,
+  .md-sidebar--primary .md-nav__link.categorie-courante {
+    background: #4d4d4d;
+    color: #fff !important;
+  }
+  .md-sidebar--primary .md-nav__link--active,
+  .md-sidebar--primary .md-nav__link.categorie-courante { font-weight: 700; }
+  .md-sidebar--primary .md-nav__item > .md-nav,
+  .md-sidebar--primary .md-nav__icon,
+  .md-sidebar--primary .md-nav__source { display: none !important; }
+}

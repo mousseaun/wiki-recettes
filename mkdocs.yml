@@ -42,9 +42,13 @@ plugins:
 
 hooks:
   - hooks/liste_recettes.py   # listes de recettes des pages de catégories
+  - hooks/cache.py            # ?v=empreinte sur CSS/JS (cache des navigateurs)
 
 extra_css:
   - stylesheets/recettes.css
+
+extra_javascript:
+  - javascripts/categorie-courante.js
 
 markdown_extensions:
   - attr_list

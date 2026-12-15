@@ -2,13 +2,13 @@
 # sont ajoutées automatiquement, en ordre alphabétique.
 nav:
   - Accueil: index.md
-  - Déjeuner: recettes/dejeuner
-  - Entrées: recettes/entrees
-  - Soupes: recettes/soupes
-  - Pains: recettes/pains
-  - Accompagnements: recettes/accompagnements
-  - Plats principaux: recettes/plats
-  - Desserts: recettes/desserts
-  - Boissons: recettes/boissons
+  - Déjeuner: recettes/dejeuner/index.md
+  - Entrées: recettes/entrees/index.md
+  - Soupes: recettes/soupes/index.md
+  - Pains: recettes/pains/index.md
+  - Accompagnements: recettes/accompagnements/index.md
+  - Plats principaux: recettes/plats/index.md
+  - Desserts: recettes/desserts/index.md
+  - Boissons: recettes/boissons/index.md
   - Thermomix: thermomix.md
   - Étiquettes: etiquettes.md
