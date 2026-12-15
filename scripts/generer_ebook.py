@@ -35,7 +35,8 @@ _spec.loader.exec_module(ingredients)
 CSS = """
 body { font-family: Verdana, Tahoma, sans-serif; line-height: 1.45; }
 h1 { color: #555; border-bottom: 3px solid #92847b; padding-bottom: .2em; }
-h2 { color: #555; margin-top: 2em; }
+h1, h2 { page-break-before: always; break-before: page; }
+h2 { color: #555; margin-top: 0; }
 h2.section-titre { color: #92847b; font-variant: small-caps; text-align: center; }
 h3 { color: #666; font-size: 1.05em; }
 p.fiche { font-size: .85em; color: #555; border-left: 3px solid #92847b; padding-left: .6em; }
@@ -183,7 +184,7 @@ def main(argv=None) -> int:
         subprocess.run([
             pandoc(), str(t / "livre.md"), "--metadata-file", str(t / "meta.yaml"),
             "-f", "markdown+pipe_tables+fenced_divs+bracketed_spans",
-            "-o", str(args.sortie), "--toc", "--toc-depth=2", "--split-level=1",
+            "-o", str(args.sortie), "--toc", "--toc-depth=2", "--split-level=2",
             "--css", str(t / "style.css"),
         ], check=True)
     n = sum(1 for _, d in categories() for f in d.glob("*.md") if f.name != "index.md")
