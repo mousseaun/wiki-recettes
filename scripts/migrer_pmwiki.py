@@ -187,7 +187,10 @@ class Convertisseur:
                 return texte
             if noeud.find("img"):
                 return texte  # image cliquable : garder l'image seulement
-            return f"[{texte or href}]({urljoin(self.page_url, href)})"
+            url = urljoin(self.page_url, href)
+            if not texte or texte == href or texte == url:  # lien brut : afficher le domaine
+                texte = urlparse(url).netloc.removeprefix("www.") or url
+            return f"[{texte}]({url})"
         if nom in ("sup", "sub", "span", "font", "small", "big", "u", "code", "tt"):
             return interieur
         return interieur

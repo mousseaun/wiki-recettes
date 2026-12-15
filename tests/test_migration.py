@@ -64,3 +64,9 @@ def test_nom_page():
     assert mig.nom_page("https://normandmousseau.com/wiki/pmwiki.php?n=Entr%c3%a9es.Hummus") == "Entrées.Hummus"
     assert mig.nom_page("https://x/pmwiki.php?n=Main.Accueil?action=edit") == "Main.Accueil"
     assert mig.nom_page("https://lapresse.ca") is None
+
+
+def test_lien_brut_affiche_le_domaine():
+    c = mig.Convertisseur(URL, [], "x")
+    a = BeautifulSoup('<a href="https://www.ricardo.com/a?b=1">https://www.ricardo.com/a?b=1</a>', "html.parser").a
+    assert c.en_ligne(a) == "[ricardo.com](https://www.ricardo.com/a?b=1)"
